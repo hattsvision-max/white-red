@@ -1,0 +1,1404 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WHITE / RED — Biomimetic Smile Design · Participant Questionnaire</title>
+<meta name="description" content="สำหรับผู้เข้าร่วมคอร์ส WHITE / RED · กำหนดการ 3 วัน และแบบสอบถามก่อนเข้าเรียน · A 3-day veneer course with Dr. Hattapol Kumchai · 16–18 January 2027">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="WHITE / RED — Biomimetic Smile Design">
+<meta property="og:description" content="สำหรับผู้เข้าร่วมคอร์ส · กำหนดการ 3 วัน และแบบสอบถามก่อนเข้าเรียน · 16–18 January 2027">
+<meta property="og:image" content="https://hattsvision-max.github.io/white-red/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://hattsvision-max.github.io/white-red/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@200;300;400;500&family=Noto+Sans+Thai:wght@300;400;500&family=Noto+Serif+Thai:wght@300;400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<style>
+/* ============ tokens ============ */
+:root{
+  --bg:#000;--panel:#080809;--panel2:#0f0f11;
+  --white:#f3f1ec;--mute:rgba(243,241,236,.70);--dim:rgba(243,241,236,.46);--hair:rgba(243,241,236,.20);--faint:rgba(243,241,236,.09);
+  --red:#e1222c;--red-soft:rgba(225,34,44,.12);
+  --sans:"Jost","Noto Sans Thai",ui-sans-serif,system-ui,sans-serif;
+  --thai:"Noto Sans Thai","Jost",ui-sans-serif,system-ui,sans-serif;
+  --serif:"Bodoni Moda","Noto Serif Thai",Didot,"Times New Roman",serif;
+  --serif-th:"Noto Serif Thai","Bodoni Moda",serif;
+  --gut:clamp(22px,5.4vw,76px);
+  --ease:cubic-bezier(.2,.7,.1,1);
+  --hdr:76px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--hdr) + 16px)}
+body{margin:0;background:var(--bg);color:var(--white);font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,textarea,select{font:inherit;color:inherit}
+::selection{background:var(--red);color:#fff}
+.th{font-family:var(--thai)}
+.wrap{width:min(1280px,100% - 2*var(--gut));margin-inline:auto}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sq{display:inline-block;width:7px;height:7px;background:var(--red);flex:none}
+.cap{font-family:var(--sans);font-size:11px;font-weight:400;letter-spacing:.34em;text-transform:uppercase;color:var(--mute)}
+.red{color:var(--red)}
+
+/* ============ viewfinder corners (poster signature) ============ */
+.vf{position:fixed;inset:10px;pointer-events:none;z-index:70}
+.vf i{position:absolute;width:24px;height:24px;border:0 solid rgba(243,241,236,.42)}
+.vf i:nth-child(1){top:0;left:0;border-top-width:1px;border-left-width:1px}
+.vf i:nth-child(2){top:0;right:0;border-top-width:1px;border-right-width:1px}
+.vf i:nth-child(3){bottom:0;left:0;border-bottom-width:1px;border-left-width:1px}
+.vf i:nth-child(4){bottom:0;right:0;border-bottom-width:1px;border-right-width:1px}
+@media(min-width:900px){.vf{inset:16px}.vf i{width:42px;height:42px}}
+
+/* ============ header ============ */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:60;height:var(--hdr);display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 var(--gut);transition:background .5s,border-color .5s,height .5s;border-bottom:1px solid transparent}
+.hdr.scrolled{background:rgba(0,0,0,.74);-webkit-backdrop-filter:blur(16px) saturate(1.3);backdrop-filter:blur(16px) saturate(1.3);border-bottom-color:var(--faint);--hdr:64px}
+.hdr .logo{display:block;line-height:0}
+.hdr .logo img{height:38px;width:auto;transition:height .5s}
+.hdr.scrolled .logo img{height:32px}
+.nav{display:none;gap:38px}
+.nav a{font-size:11px;font-weight:400;letter-spacing:.32em;text-transform:uppercase;text-decoration:none;color:var(--dim);position:relative;padding:8px 0;transition:color .3s}
+.nav a:hover,.nav a.on{color:var(--white)}
+.nav a::after{content:"";position:absolute;left:0;right:.32em;bottom:0;height:1px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.nav a.on::after{transform:scaleX(1)}
+.hdr-cta{display:inline-flex;align-items:center;gap:12px;height:40px;padding:0 16px;border:1px solid var(--hair);text-decoration:none;font-family:var(--thai);font-size:13px;transition:border-color .3s,background .3s}
+.hdr-cta:hover{border-color:var(--white)}
+.hdr-cta .en{display:none}
+.hdr .prog{position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--red);transform-origin:left;transform:scaleX(var(--p,0))}
+@media(min-width:1000px){.nav{display:flex}.hdr-cta .en{display:inline;font-family:var(--sans);font-size:10px;letter-spacing:.28em;color:var(--dim)}}
+
+/* ============ reveal ============ */
+.r{opacity:0;transform:translateY(18px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease);transition-delay:var(--d,0s)}
+.r.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.r{opacity:1;transform:none;transition:none}*{animation:none!important}}
+
+/* ============ buttons ============ */
+.btn{display:inline-flex;align-items:center;gap:16px;min-height:56px;padding:0 26px;border:1px solid var(--hair);background:none;text-decoration:none;cursor:pointer;font-family:var(--thai);font-size:15px;font-weight:400;transition:background .4s var(--ease),border-color .4s,color .4s}
+.btn .en{font-family:var(--sans);font-size:10px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;color:var(--dim);transition:color .4s}
+.btn .arr{position:relative;width:22px;height:1px;background:currentColor;transition:width .45s var(--ease);flex:none}
+.btn .arr::after{content:"";position:absolute;right:0;top:-3px;width:7px;height:7px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
+.btn:hover .arr{width:34px}
+.btn:hover{border-color:var(--white)}
+.btn-solid{background:var(--white);border-color:var(--white);color:#000}
+.btn-solid .en{color:rgba(0,0,0,.5)}
+.btn-solid:hover{background:var(--red);border-color:var(--red);color:#fff}
+.btn-solid:hover .en{color:rgba(255,255,255,.75)}
+.btn[disabled]{opacity:.5;pointer-events:none}
+
+/* ============ section heading ============ */
+section{position:relative}
+.sec{padding:clamp(96px,13vw,180px) 0}
+.sh{display:flex;align-items:center;gap:16px;margin-bottom:clamp(40px,6vw,72px)}
+.sh .no{font-size:12px;letter-spacing:.2em;color:var(--red);font-variant-numeric:tabular-nums}
+.sh .lbl{font-size:11px;font-weight:400;letter-spacing:.36em;text-transform:uppercase;color:var(--mute)}
+.sh .ln{flex:1;height:1px;background:var(--hair);transform-origin:left;transform:scaleX(0);transition:transform 1.4s var(--ease) .2s}
+.sh.in .ln{transform:scaleX(1)}
+.sh .ct{font-size:11px;letter-spacing:.2em;color:var(--dim);font-variant-numeric:tabular-nums}
+.sh .ct b{color:var(--red);font-weight:400}
+.h2{font-family:var(--sans);font-weight:200;font-size:clamp(40px,7.4vw,104px);line-height:.98;letter-spacing:.02em;margin:0}
+.h2-th{font-family:var(--serif-th);font-weight:300;font-size:clamp(20px,2.4vw,28px);line-height:1.5;color:var(--mute);margin:18px 0 0}
+
+/* ============ hero ============ */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:calc(var(--hdr) + 8px) 0 clamp(40px,6vh,72px);overflow:hidden}
+.hero-art{position:absolute;top:calc(var(--hdr) - 10px);right:-6vw;width:min(112vw,1180px);pointer-events:none}
+.hero-art img{width:100%;animation:drift 22s ease-in-out infinite alternate;-webkit-mask-image:radial-gradient(120% 95% at 62% 42%,#000 58%,transparent 82%);mask-image:radial-gradient(120% 95% at 62% 42%,#000 58%,transparent 82%)}
+.hero-art .in-load{opacity:0;transform:scale(1.04);transition:opacity 2.2s var(--ease),transform 3s var(--ease)}
+.hero-art .in-load.on{opacity:1;transform:none}
+@keyframes drift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-1.4%,1.2%,0) scale(1.035)}}
+.hero-copy{position:relative}
+.eyebrow{display:flex;align-items:center;gap:14px;margin:0 0 22px;font-family:var(--thai);font-size:14px;color:var(--mute)}
+.eyebrow .en{font-family:var(--sans);font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--dim)}
+.eyebrow .bar{width:28px;height:1px;background:var(--hair)}
+.title{margin:0;font-family:var(--sans);font-weight:200;font-size:clamp(50px,13.2vw,184px);line-height:.9;letter-spacing:.035em;display:flex;align-items:baseline;flex-wrap:nowrap;white-space:nowrap}
+.title .sl{display:inline-block;margin:0 .14em 0 .1em;color:var(--white);opacity:.9;transform-origin:bottom}
+.title .rd{color:var(--red)}
+.title .ch{display:inline-block;opacity:0;transform:translateY(.12em);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease)}
+.title.go .ch{opacity:1;transform:none}
+.sub{margin:22px 0 0;font-size:clamp(11px,1.5vw,17px);font-weight:300;letter-spacing:.62em;text-transform:uppercase;color:var(--white);opacity:.9}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:22px 28px;margin:clamp(30px,5vh,52px) 0 0;padding-top:clamp(24px,4vh,36px);border-top:1px solid var(--hair)}
+.facts dt{font-size:10px;font-weight:400;letter-spacing:.34em;text-transform:uppercase;color:var(--dim);margin-bottom:8px}
+.facts dd{margin:0;font-size:15px;line-height:1.5}
+.facts .course dd{font-size:12px;letter-spacing:.32em;text-transform:uppercase;line-height:1.9}
+.facts .course em{font-style:normal;color:var(--red)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(28px,4.5vh,44px)}
+.scroll-cue{position:absolute;right:var(--gut);bottom:clamp(40px,6vh,72px);display:none;flex-direction:column;align-items:center;gap:14px;font-size:9.5px;letter-spacing:.4em;color:var(--dim);writing-mode:vertical-rl}
+.scroll-cue i{display:block;width:1px;height:64px;background:linear-gradient(var(--white),transparent);animation:cue 2.4s var(--ease) infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(min-width:760px){.facts{grid-template-columns:1.1fr 1fr 1.25fr 1fr}}
+@media(max-width:1099px){
+  .hero{justify-content:flex-start;padding-top:calc(var(--hdr) - 6px)}
+  .hero-art{position:relative;top:auto;right:auto;width:auto;margin:0 -9vw -4vw -15vw}
+  .hero-art img{-webkit-mask-image:radial-gradient(110% 92% at 58% 44%,#000 60%,transparent 84%);mask-image:radial-gradient(110% 92% at 58% 44%,#000 60%,transparent 84%)}
+}
+@media(min-width:760px) and (max-width:1099px){
+  .hero-art{margin:0 -6vw -3vw 6vw}
+  .title{font-size:12.4vw}
+}
+@media(max-width:759px){
+  .eyebrow{flex-wrap:wrap;row-gap:4px}
+  .eyebrow .bar{display:none}
+  .facts .course{grid-column:1/-1}
+  .hero .actions .btn{flex:1 1 100%;justify-content:space-between}
+}
+@media(min-width:1100px){
+  .hero-art{width:min(55vw,1060px);right:-3vw;top:calc(var(--hdr) - 14px)}
+  .hero-art img{-webkit-mask-image:radial-gradient(130% 100% at 70% 40%,#000 55%,transparent 80%);mask-image:radial-gradient(130% 100% at 70% 40%,#000 55%,transparent 80%)}
+  .title{font-size:clamp(60px,8.2vw,150px)}
+  .scroll-cue{display:flex}
+}
+/* ============ welcome ============ */
+.welcome-grid{display:grid;gap:44px}
+@media(min-width:960px){.welcome-grid{grid-template-columns:5fr 6fr;gap:96px;align-items:start}}
+.dear{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(44px,6.4vw,92px);line-height:1;margin:0;letter-spacing:-.01em}
+.dear-th{font-family:var(--serif-th);font-weight:300;font-size:clamp(22px,2.6vw,32px);line-height:1.45;margin:22px 0 0}
+.dear-th b{font-family:var(--sans);font-weight:300;letter-spacing:.06em}
+.letter p{font-family:var(--thai);font-size:clamp(16px,1.35vw,18px);line-height:1.95;color:var(--mute);margin:0 0 22px}
+.letter p.en{font-family:var(--sans);font-size:15px;line-height:1.8;color:var(--dim)}
+.letter .sign{display:flex;align-items:center;gap:18px;margin-top:34px;padding-top:26px;border-top:1px solid var(--faint)}
+.letter .sign img{height:30px;width:auto;opacity:.92}
+.letter .sign span{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--dim)}
+.countdown{margin-top:clamp(70px,9vw,120px);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);display:grid;gap:0}
+@media(min-width:900px){.countdown{grid-template-columns:1.2fr 2fr}}
+.cd-l{padding:28px 0;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.cd-l .cap{color:var(--dim)}
+.cd-l .when{font-size:15px;line-height:1.6}
+.cd-l .when .th{color:var(--mute);font-size:14px}
+.cd-r{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--faint)}
+@media(min-width:900px){.cd-r{border-top:0;border-left:1px solid var(--faint)}}
+.cd-r div{padding:26px 0 24px;text-align:center;border-left:1px solid var(--faint)}
+.cd-r div:first-child{border-left:0}
+.cd-r b{display:block;font-weight:200;font-size:clamp(38px,6vw,76px);line-height:1;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.cd-r span{display:block;margin-top:12px;font-size:9.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--dim)}
+.cd-r span i{font-style:normal;font-family:var(--thai);letter-spacing:0;font-size:11px;display:block;margin-top:4px;text-transform:none}
+
+/* ============ programme ============ */
+.prog-head{display:grid;gap:28px;margin-bottom:clamp(48px,7vw,88px)}
+@media(min-width:960px){.prog-head{grid-template-columns:1.4fr 1fr;align-items:end}}
+.prog-head .note{font-family:var(--thai);color:var(--mute);font-size:15px;line-height:1.85;margin:0}
+.prog-head .note .en{display:block;font-family:var(--sans);color:var(--dim);font-size:13.5px;margin-top:8px}
+.cards{display:grid;gap:14px}
+@media(min-width:900px){.cards{grid-template-columns:repeat(3,1fr);gap:18px}}
+.card{position:relative;display:flex;flex-direction:column;min-height:520px;border:1px solid var(--faint);background:var(--panel);overflow:hidden;cursor:pointer;text-align:left;padding:0;transition:border-color .5s}
+.card:hover,.card:focus-visible{border-color:var(--hair);outline:none}
+.card .art{position:absolute;inset:0 0 0 auto;width:72%;display:flex;justify-content:flex-end;align-items:flex-start}
+.card .art img{height:100%;width:auto;max-width:none;object-fit:cover;opacity:.9;transition:transform 1.6s var(--ease),opacity .8s;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+.card:hover .art img{transform:scale(1.04);opacity:1}
+.card .art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.92) 82%)}
+.card .ct{position:relative;margin-top:auto;padding:28px 26px 26px}
+.card .top{position:absolute;top:24px;left:26px;right:26px;display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--mute)}
+.card .top b{font-weight:400;color:var(--white)}
+.card .top span:last-child{display:none}
+.card .lead{font-family:var(--serif);font-style:italic;font-size:24px;line-height:1;margin:0 0 4px;color:var(--mute)}
+.card .word{font-family:var(--serif);font-weight:400;font-size:clamp(54px,5.4vw,78px);line-height:.95;margin:0;letter-spacing:-.005em}
+.card .word.rd{color:var(--red)}
+.card .meta{margin-top:20px;padding-top:18px;border-top:1px solid var(--hair);display:grid;gap:8px;font-size:14px}
+.card .meta div{display:flex;gap:10px;align-items:center}
+.card .meta .th{color:var(--mute);font-size:13.5px}
+.card .meta svg{width:15px;height:15px;flex:none;color:var(--red)}
+.card .go{display:flex;align-items:center;gap:12px;margin-top:20px;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--dim);transition:color .3s}
+.card:hover .go{color:var(--white)}
+.card .go .arr{position:relative;width:20px;height:1px;background:currentColor;transition:width .45s var(--ease)}
+.card .go .arr::after{content:"";position:absolute;right:0;top:-3px;width:7px;height:7px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
+.card:hover .go .arr{width:32px}
+
+/* tabs */
+.agenda{margin-top:clamp(80px,10vw,140px)}
+.tabs{position:sticky;top:calc(var(--hdr) - 1px);z-index:20;display:grid;grid-template-columns:repeat(3,1fr);background:rgba(0,0,0,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.tab{position:relative;background:none;border:0;border-left:1px solid var(--faint);padding:16px 10px 15px;text-align:left;cursor:pointer;color:var(--dim);transition:color .3s,background .3s}
+.tab:first-child{border-left:0}
+.tab:hover{color:var(--mute)}
+.tab[aria-selected="true"]{color:var(--white);background:rgba(243,241,236,.025)}
+.tab .d{display:block;font-size:10px;letter-spacing:.3em;text-transform:uppercase}
+.tab .w{display:block;font-family:var(--serif);font-size:clamp(17px,2.2vw,26px);line-height:1.2;margin-top:4px}
+.tab .dt{display:none;font-size:12px;letter-spacing:.12em;margin-top:2px}
+.tab::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.tab[aria-selected="true"]::after{transform:scaleX(1)}
+@media(min-width:700px){.tab{padding:20px 26px 18px}.tab .dt{display:block}}
+.panels{position:relative}
+.panel{padding-top:clamp(48px,7vw,90px);animation:pin .9s var(--ease)}
+.panel[hidden]{display:none}
+@keyframes pin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.dp{display:grid;gap:40px}
+@media(min-width:1040px){.dp{grid-template-columns:minmax(0,7.2fr) minmax(0,4fr);gap:80px}}
+.dp-head{margin-bottom:clamp(36px,5vw,60px)}
+.dp-head .k{display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--red);margin-bottom:18px}
+.dp-head .k span:last-child{color:var(--dim)}
+.dp-head .lead{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(30px,4.2vw,54px);line-height:1;margin:0}
+.dp-head .big{position:relative;font-family:var(--serif);font-weight:400;font-size:clamp(76px,12.5vw,176px);line-height:.88;margin:4px 0 0;padding-left:.42em;letter-spacing:-.01em}
+.dp-head .big::before{content:"";position:absolute;left:.06em;bottom:.02em;width:1px;height:1.06em;background:var(--hair);transform:rotate(24deg);transform-origin:bottom left}
+.dp-head .big.rd{color:var(--red)}
+.dp-meta{display:flex;flex-wrap:wrap;gap:14px 30px;margin-top:28px;padding-top:20px;border-top:1px solid var(--hair);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.dp-meta>*{display:flex;align-items:center;gap:10px}
+.dp-meta svg{width:15px;height:15px;color:var(--red);flex:none}
+.dp-meta a{text-decoration:none;border-bottom:1px solid var(--hair);padding-bottom:1px;transition:border-color .3s,color .3s}
+.dp-meta a:hover{border-color:var(--white);color:var(--white)}
+.dp-stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.dp-stats span{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);border:1px solid var(--faint);padding:7px 12px}
+.dp-stats span b{color:var(--white);font-weight:400;margin-right:6px}
+.half{margin-top:clamp(36px,5vw,56px)}
+.half:first-of-type{margin-top:0}
+.half h3{display:flex;align-items:center;gap:16px;margin:0 0 4px;font-size:11px;font-weight:400;letter-spacing:.36em;text-transform:uppercase;color:var(--red)}
+.half h3::after{content:"";flex:1;height:1px;background:var(--white);opacity:.55}
+.ag{list-style:none;margin:0;padding:0}
+.ag li{display:grid;grid-template-columns:1fr;gap:6px;padding:24px 0;border-bottom:1px solid var(--faint)}
+.ag .tm{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;letter-spacing:.06em;color:var(--mute);font-variant-numeric:tabular-nums}
+.ag .tag{display:inline-flex;align-items:center;gap:8px;font-family:var(--serif);font-style:italic;font-size:14.5px;color:var(--dim);letter-spacing:0}
+.ag .tag svg{width:15px;height:15px}
+.ag li.hands .tag{color:var(--red)}
+.ag h4{font-family:var(--serif);font-weight:400;font-size:clamp(21px,2.1vw,26px);line-height:1.22;margin:4px 0 0;letter-spacing:.005em}
+.ag p{margin:4px 0 0;color:var(--mute);font-size:15px;line-height:1.65;max-width:62ch}
+.ag li.brk{padding:15px 0}
+.ag li.brk .bt{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--mute)}
+.ag li.brk .bn{font-family:var(--thai);font-size:12.5px;color:var(--dim);margin-top:2px}
+@media(min-width:700px){
+  .ag li{grid-template-columns:150px 1fr auto;gap:24px;align-items:baseline}
+  .ag .tm{display:block}
+  .ag .tm .tag{display:none}
+  .ag .tg{display:block;text-align:right;white-space:nowrap}
+  .ag li.brk{grid-template-columns:150px 1fr}
+}
+.ag .tg{display:none}
+.dp-art{display:none}
+@media(min-width:1040px){
+  .dp-art{display:block;position:sticky;top:calc(var(--hdr) + 90px);align-self:start;height:min(74vh,780px)}
+  .dp-art img{height:100%;width:100%;object-fit:contain;object-position:right center;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent);mask-image:linear-gradient(180deg,#000 82%,transparent)}
+  .dp-art figcaption{position:absolute;left:0;bottom:6%;writing-mode:vertical-rl;transform:rotate(180deg);font-size:10px;letter-spacing:.42em;text-transform:uppercase;color:var(--dim)}
+}
+.legend{display:flex;flex-wrap:wrap;gap:18px 28px;margin-top:36px;font-size:12px;color:var(--dim)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend svg{width:15px;height:15px;color:var(--red)}
+
+/* ============ instructor ============ */
+.instructor{overflow:hidden}
+.ins{display:grid;gap:30px;align-items:end}
+@media(min-width:960px){.ins{grid-template-columns:1fr 1fr;gap:40px}}
+.ins-art{position:relative;order:-1;margin:0 calc(-1*var(--gut))}
+.ins-art img{width:100%;max-height:92vh;object-fit:contain;object-position:right bottom;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent);mask-image:linear-gradient(180deg,#000 80%,transparent)}
+@media(max-width:959px){.ins-art img{max-height:74vh;object-fit:cover;object-position:62% top}}
+@media(min-width:960px){.ins-art{order:2;margin:0}.ins-art img{height:min(92vh,980px);width:auto;margin-left:auto}}
+.ins-the{font-size:clamp(13px,1.3vw,16px);letter-spacing:.62em;margin:0 0 10px}
+.ins-ins{font-size:clamp(18px,2.2vw,28px);letter-spacing:.72em;color:var(--red);margin:0}
+.ins-name{font-family:var(--sans);font-weight:300;font-size:clamp(38px,5.6vw,80px);line-height:1.04;letter-spacing:.07em;text-transform:uppercase;margin:34px 0 0;padding-top:32px;border-top:1px solid var(--hair)}
+.cred{display:flex;flex-direction:column;gap:14px;margin-top:30px}
+.cred img{width:min(340px,80%)}
+.cred span{font-size:11px;letter-spacing:.36em;text-transform:uppercase;color:var(--mute)}
+.focus{list-style:none;margin:40px 0 0;padding:28px 0 0;border-top:1px solid var(--hair);display:grid;gap:12px}
+.focus li{display:flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.36em;text-transform:uppercase;color:var(--mute)}
+.focus li::before{content:"";width:18px;height:1px;background:var(--red)}
+.ins .wr{margin-top:40px;font-weight:200;font-size:clamp(34px,4vw,56px);letter-spacing:.04em;line-height:1}
+.ins .wr span{color:var(--red)}
+.ins .wr small{display:block;font-size:15px;font-weight:300;letter-spacing:.04em;color:var(--mute);margin-top:12px}
+
+/* ============ questionnaire ============ */
+.qa{display:grid;gap:40px}
+@media(min-width:1080px){.qa{grid-template-columns:minmax(0,4fr) minmax(0,7.4fr);gap:72px;align-items:start}}
+.qa-side{position:relative}
+@media(min-width:1080px){.qa-side{position:sticky;top:calc(var(--hdr) + 40px)}}
+.qa-side .h2{font-size:clamp(38px,3.7vw,60px)}
+.qa-side .h2-th{font-size:clamp(19px,2vw,24px)}
+.qa-side .est{display:flex;align-items:center;gap:14px;margin-top:26px;font-size:13px;color:var(--mute)}
+.qa-side .est .th{font-size:14px}
+.qa-side .est i{width:28px;height:1px;background:var(--hair)}
+.stepper{list-style:none;margin:40px 0 0;padding:0;display:none;position:relative}
+@media(min-width:1080px){.stepper{display:block}}
+.stepper::before{content:"";position:absolute;left:5px;top:22px;bottom:30px;width:1px;background:var(--faint)}
+.stepper::after{content:"";position:absolute;left:5px;top:22px;width:1px;background:var(--red);height:calc((100% - 52px) * var(--sp,0));transition:height .8s var(--ease)}
+.stepper li{position:relative;display:grid;grid-template-columns:22px 1fr;gap:16px;padding:12px 0;color:var(--dim);transition:color .4s}
+.stepper li::before{content:"";width:11px;height:11px;margin-top:6px;border:1px solid var(--dim);background:#000;transition:all .4s;position:relative;z-index:1}
+.stepper li.on{color:var(--white)}
+.stepper li.on::before{border-color:var(--red);background:var(--red)}
+.stepper li.done::before{border-color:var(--red);background:#000;box-shadow:inset 0 0 0 2px #000,inset 0 0 0 6px var(--red)}
+.stepper b{display:block;font-family:var(--thai);font-weight:400;font-size:16px}
+.stepper small{display:block;font-size:10px;letter-spacing:.3em;text-transform:uppercase;opacity:.75}
+.qa-bust{display:none;margin-top:36px}
+@media(min-width:1080px){.qa-bust{display:block}.qa-bust img{width:100%;max-width:380px;opacity:.9;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 96%);mask-image:linear-gradient(180deg,#000 55%,transparent 96%)}}
+
+.fcard{position:relative;background:var(--panel);border:1px solid var(--faint);padding:clamp(24px,4.4vw,60px)}
+.fcard::before,.fcard::after{content:"";position:absolute;width:18px;height:18px;border:0 solid var(--red)}
+.fcard::before{top:-1px;left:-1px;border-top-width:1px;border-left-width:1px}
+.fcard::after{bottom:-1px;right:-1px;border-bottom-width:1px;border-right-width:1px}
+.fhead{position:sticky;top:calc(var(--hdr) - 1px);z-index:15;margin:calc(-1*clamp(24px,4.4vw,60px)) calc(-1*clamp(24px,4.4vw,60px)) 0;padding:16px clamp(24px,4.4vw,60px);background:rgba(8,8,9,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--faint)}
+.fhead .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.fhead .s{font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--dim)}
+.fhead .s b{color:var(--red);font-weight:400}
+.fhead .t{font-family:var(--thai);font-size:14px;color:var(--mute)}
+.fhead .bar{height:1px;background:var(--faint);margin-top:12px;position:relative;overflow:hidden}
+.fhead .bar i{position:absolute;inset:0;background:var(--red);transform-origin:left;transform:scaleX(var(--fp,.33));transition:transform .8s var(--ease)}
+.notice{display:none;margin:26px 0 0;padding:16px 18px;border:1px solid var(--hair);font-family:var(--thai);font-size:14px;color:var(--mute);line-height:1.7}
+.notice.on{display:flex;gap:12px;align-items:flex-start}
+.notice .sq{margin-top:8px}
+.step{animation:stepin .7s var(--ease)}
+.step[hidden]{display:none}
+@keyframes stepin{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+.step-intro{margin:34px 0 8px}
+.step-intro h3{font-family:var(--serif-th);font-weight:300;font-size:clamp(26px,3vw,36px);line-height:1.35;margin:0}
+.step-intro h3 small{display:block;font-family:var(--serif);font-style:italic;font-size:clamp(17px,1.7vw,21px);color:var(--dim);margin-top:2px}
+.step-intro p{font-family:var(--thai);color:var(--mute);font-size:15px;line-height:1.85;margin:16px 0 0;max-width:60ch}
+.step-intro p .en{display:block;font-family:var(--sans);color:var(--dim);font-size:13.5px;margin-top:4px}
+
+.q{border:0;margin:0;padding:34px 0 0;min-width:0}
+.step .q{border-top:1px solid var(--faint);margin-top:34px}
+.step .step-intro+.q{border-top:0;margin-top:0}
+.q legend,.q .legend-l{display:block;padding:0;margin:0 0 18px;width:100%}
+.qn{display:inline-block;font-size:11px;letter-spacing:.2em;color:var(--red);font-variant-numeric:tabular-nums;margin-bottom:8px}
+.qt{display:block;font-family:var(--thai);font-weight:400;font-size:clamp(17px,1.6vw,19.5px);line-height:1.55;color:var(--white)}
+.qe{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim);margin-top:5px;line-height:1.6}
+.qh{display:inline-block;font-family:var(--thai);font-size:12px;color:var(--dim);margin-left:8px;letter-spacing:0;text-transform:none}
+.opt-req{color:var(--red)}
+
+.opts{display:grid;gap:10px}
+@media(min-width:620px){.opts.c2{grid-template-columns:1fr 1fr}.opts.c3{grid-template-columns:repeat(3,1fr)}.opts.c4{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.opts.c4{grid-template-columns:repeat(4,1fr)}.opts.c5{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:620px) and (max-width:899px){.opts.c5{grid-template-columns:repeat(3,1fr)}}
+.opt{position:relative;display:flex;gap:14px;align-items:center;min-height:64px;padding:13px 18px;border:1px solid var(--hair);cursor:pointer;transition:border-color .35s,background .35s;-webkit-tap-highlight-color:transparent}
+.opt:hover{border-color:rgba(243,241,236,.45)}
+.opt input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.opt .bx{flex:none;width:14px;height:14px;border:1px solid var(--dim);position:relative;transition:border-color .35s}
+.opt .bx::after{content:"";position:absolute;inset:2px;background:var(--red);transform:scale(0);transition:transform .4s var(--ease)}
+.opt.on{border-color:rgba(243,241,236,.82);background:rgba(243,241,236,.04)}
+.opt.on .bx{border-color:var(--red)}
+.opt.on .bx::after{transform:scale(1)}
+.opt input:focus-visible~.bx{outline:1px solid var(--white);outline-offset:4px}
+.opt .tx b{display:block;font-family:var(--thai);font-weight:400;font-size:15.5px;line-height:1.4}
+.opt .tx small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin-top:3px;line-height:1.5}
+.opts.compact .opt{min-height:54px;padding:10px 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips .opt{min-height:0;padding:11px 15px;gap:11px}
+.chips .opt .bx{width:11px;height:11px}
+.chips .opt .tx b{font-size:14.5px;display:inline}
+.chips .opt .tx small{display:inline;margin:0 0 0 8px;letter-spacing:.14em}
+.opts.pills .opt{justify-content:center;text-align:center;padding:10px 8px}
+.opts.pills .bx{display:none}
+.opts.pills .opt.on{border-color:var(--red);background:var(--red-soft)}
+@media (max-width:759px){.opts.pills{grid-template-columns:1fr 1fr}.opts.pills .opt:last-child:nth-child(odd){grid-column:1/-1}}
+.multi-hint{display:block;font-family:var(--thai);font-size:12px;color:var(--dim);margin:-6px 0 14px}
+
+/* case scale */
+.scale{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.scale .opt{flex-direction:column;justify-content:center;gap:6px;text-align:center;min-height:66px;padding:10px 6px}
+.scale .opt .bx{display:none}
+.scale .opt .tx b{font-family:var(--sans);font-weight:300;font-size:16px;letter-spacing:.01em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scale .opt.on .tx b{color:var(--white)}
+.scale .opt.on{border-color:var(--red);background:var(--red-soft)}
+.scale .track{display:none}
+@media(min-width:760px){
+  .scale{grid-template-columns:repeat(9,1fr);gap:0;position:relative;padding-top:30px}
+  .scale .track{display:block;position:absolute;left:5.5556%;right:5.5556%;top:9px;height:1px;background:var(--hair)}
+  .scale .track i{position:absolute;left:0;top:0;height:1px;width:calc(100% * var(--v,0));background:var(--red);transition:width .7s var(--ease)}
+  .scale .opt{border:0;background:none!important;min-height:0;padding:0 2px 6px}
+  .scale .opt::before{content:"";position:absolute;top:-26px;left:50%;width:11px;height:11px;margin-left:-6px;border:1px solid var(--dim);background:var(--panel);border-radius:50%;transition:all .4s var(--ease)}
+  .scale .opt.on::before,.scale .opt.past::before{border-color:var(--red);background:var(--red)}
+  .scale .opt.on::before{box-shadow:0 0 0 5px var(--red-soft)}
+  .scale .opt .tx b{font-size:14.5px;color:var(--mute)}
+  .scale .opt:hover .tx b{color:var(--white)}
+}
+.scale .opt .tx small{letter-spacing:.16em}
+
+/* text fields */
+.field{position:relative;margin-top:6px}
+.field+.field{margin-top:22px}
+.fields2{display:grid;gap:22px}
+@media(min-width:620px){.fields2{grid-template-columns:1fr 1fr;gap:28px}}
+.fields2 .field,.fields2 .field+.field{margin-top:0}
+.field input,.field textarea{display:block;width:100%;background:transparent;border:0;border-bottom:1px solid var(--hair);border-radius:0;padding:28px 0 12px;font-family:var(--thai);font-size:17px;font-weight:400;color:var(--white);outline:none;-webkit-appearance:none;appearance:none;transition:border-color .3s}
+.field textarea{min-height:110px;resize:vertical;line-height:1.7;border:1px solid var(--hair);padding:30px 16px 14px;margin-top:4px}
+.field label{position:absolute;left:0;top:28px;pointer-events:none;font-family:var(--thai);font-size:16px;color:var(--dim);transition:all .35s var(--ease);transform-origin:left top}
+.field label small{font-family:var(--sans);font-size:10px;letter-spacing:.22em;text-transform:uppercase;margin-left:8px}
+.field textarea~label{left:16px;top:32px}
+.field input:focus~label,.field input:not(:placeholder-shown)~label,.field textarea:focus~label,.field textarea:not(:placeholder-shown)~label{top:4px;font-size:12.5px;color:var(--mute)}
+.field textarea:focus~label,.field textarea:not(:placeholder-shown)~label{top:12px}
+.field .ul{position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .55s var(--ease)}
+.field input:focus~.ul{transform:scaleX(1)}
+.field textarea:focus{border-color:rgba(243,241,236,.55)}
+.field .hint{display:block;font-family:var(--thai);font-size:12px;color:var(--dim);margin-top:8px}
+.sub-field{margin-top:16px}
+
+/* conditional reveal */
+.cond{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease),opacity .5s;opacity:0}
+.cond>.ci{overflow:hidden;min-height:0}
+.cond.open{grid-template-rows:1fr;opacity:1}
+
+/* errors */
+.err{display:none;align-items:center;gap:8px;margin:12px 0 0;font-family:var(--thai);font-size:13px;color:#ff6b70}
+.err::before{content:"";width:6px;height:6px;background:var(--red)}
+.invalid .err{display:flex}
+.invalid .opt{border-color:rgba(225,34,44,.55)}
+.invalid.field input,.invalid .field input{border-bottom-color:var(--red)}
+.invalid.scale-q .opt::before{border-color:var(--red)}
+
+/* nav */
+.fnav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:48px;padding-top:30px;border-top:1px solid var(--hair)}
+.back{background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:12px;padding:12px 0;font-family:var(--thai);font-size:14px;color:var(--dim);transition:color .3s}
+.back:hover{color:var(--white)}
+.back .arr{position:relative;width:20px;height:1px;background:currentColor}
+.back .arr::after{content:"";position:absolute;left:0;top:-3px;width:7px;height:7px;border-bottom:1px solid currentColor;border-left:1px solid currentColor;transform:rotate(45deg)}
+.back[hidden]{visibility:hidden;display:inline-flex}
+.privacy{font-family:var(--thai);font-size:12.5px;color:var(--dim);line-height:1.7;margin:22px 0 0}
+.privacy .en{display:block;font-family:var(--sans);font-size:11.5px}
+.send-err{display:none;margin-top:18px;padding:14px 16px;border:1px solid rgba(225,34,44,.5);font-family:var(--thai);font-size:14px;color:#ffb3b6}
+.send-err.on{display:block}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+
+/* sending overlay */
+.sending{position:absolute;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:rgba(8,8,9,.9);opacity:0;pointer-events:none;transition:opacity .5s}
+.sending.on{opacity:1;pointer-events:auto}
+.sending .ln{width:160px;height:1px;background:var(--faint);position:relative;overflow:hidden}
+.sending .ln::after{content:"";position:absolute;top:0;left:-40%;width:40%;height:1px;background:var(--red);animation:load 1.3s var(--ease) infinite}
+@keyframes load{to{left:100%}}
+.sending span{font-size:10.5px;letter-spacing:.4em;text-transform:uppercase;color:var(--dim)}
+
+/* thank you */
+.thanks{animation:stepin .9s var(--ease)}
+.thanks[hidden]{display:none}
+.thanks .mark{display:flex;align-items:center;gap:16px;font-size:11px;letter-spacing:.36em;text-transform:uppercase;color:var(--red)}
+.thanks .mark i{width:40px;height:1px;background:var(--red)}
+.thanks h3{font-family:var(--sans);font-weight:200;font-size:clamp(48px,7vw,96px);line-height:.95;letter-spacing:.04em;margin:26px 0 0}
+.thanks .hi{font-family:var(--serif-th);font-weight:300;font-size:clamp(22px,2.6vw,32px);line-height:1.5;margin:20px 0 0}
+.thanks p{font-family:var(--thai);color:var(--mute);font-size:15.5px;line-height:1.9;margin:14px 0 0;max-width:58ch}
+.thanks p .en{display:block;font-family:var(--sans);color:var(--dim);font-size:13.5px}
+.recap{margin:34px 0 0;border-top:1px solid var(--hair)}
+.recap div{display:grid;grid-template-columns:1fr;gap:4px;padding:16px 0;border-bottom:1px solid var(--faint)}
+@media(min-width:620px){.recap div{grid-template-columns:200px 1fr;gap:20px}}
+.recap dt{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--dim)}
+.recap dt i{font-style:normal;font-family:var(--thai);font-size:12px;letter-spacing:0;text-transform:none;margin-left:10px}
+.recap dd{margin:0;font-family:var(--thai);font-size:15px}
+.cal{margin-top:38px}
+.cal .cap{display:block;margin-bottom:14px;color:var(--dim)}
+.cal-links{display:flex;flex-wrap:wrap;gap:8px}
+.cal-links a{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border:1px solid var(--hair);text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;transition:border-color .3s,background .3s}
+.cal-links a:hover{border-color:var(--white)}
+.cal-links svg{width:14px;height:14px;color:var(--red)}
+.thanks .again{margin-top:36px}
+
+/* ============ footer ============ */
+.foot{border-top:1px solid var(--hair);padding:clamp(60px,8vw,100px) 0 clamp(48px,6vw,70px)}
+.foot-grid{display:grid;gap:36px}
+@media(min-width:900px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr 1fr;align-items:start}}
+.foot img{height:44px;width:auto}
+.foot h5{margin:0 0 12px;font-size:10px;font-weight:400;letter-spacing:.34em;text-transform:uppercase;color:var(--dim)}
+.foot p{margin:0;font-size:14px;line-height:1.75;color:var(--mute)}
+.foot p .th{font-size:13.5px}
+.foot-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;margin-top:clamp(48px,6vw,80px);padding-top:22px;border-top:1px solid var(--faint);font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--dim)}
+.foot-bot b{color:var(--red);font-weight:400}
+.totop{background:none;border:0;cursor:pointer;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;padding:0}
+.totop:hover{color:var(--white)}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:28px;z-index:80;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#111;border:1px solid var(--hair);padding:13px 20px;font-family:var(--thai);font-size:14px;color:var(--mute);transition:all .5s var(--ease);display:flex;gap:12px;align-items:center;width:max-content;max-width:calc(100% - 40px)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="16" rx="1"/><path d="M3.5 9.5h17M8 2.5v4M16 2.5v4"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v1"/><path d="M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol>
+</svg>
+
+<div class="vf" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<header class="hdr" id="hdr">
+  <a class="logo" href="#top" data-go="top" aria-label="hatt. Institute of Smile Architecture"><img src="assets/logo.webp" alt="hatt. Institute of Smile Architecture" width="914" height="311"></a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#welcome" data-go="welcome">Welcome</a>
+    <a href="#programme" data-go="programme">Programme</a>
+    <a href="#instructor" data-go="instructor">Instructor</a>
+    <a href="#questionnaire" data-go="questionnaire">Questionnaire</a>
+  </nav>
+  <a class="hdr-cta" href="#questionnaire" data-go="questionnaire"><span class="sq"></span>แบบสอบถาม <span class="en">Survey</span></a>
+  <i class="prog" aria-hidden="true"></i>
+</header>
+
+<main>
+<!-- ============ 01 HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-art" aria-hidden="true"><img class="in-load" id="heroImg" src="assets/hero.webp" alt="" width="1122" height="820" fetchpriority="high"></div>
+  <div class="hero-copy wrap">
+    <p class="eyebrow r" style="--d:.15s"><span class="sq"></span>สำหรับผู้เข้าร่วมคอร์ส<span class="bar"></span><span class="en">Selected participants</span></p>
+    <h1 class="title" id="title" aria-label="WHITE / RED"></h1>
+    <p class="sub r" style="--d:.9s">Biomimetic Smile Design</p>
+    <dl class="facts r" style="--d:1.1s">
+      <div class="course"><dt>Course</dt><dd>A 3-day<br><em>veneer course</em></dd></div>
+      <div><dt>Dates</dt><dd>16–18 January 2027<br><span class="th" style="color:var(--mute);font-size:13.5px">16–18 มกราคม 2570</span></dd></div>
+      <div><dt>Venues</dt><dd>Gaysorn Urban Resort<br>Bangkokthonburi University</dd></div>
+      <div><dt>Instructor</dt><dd>Dr. Hattapol Kumchai</dd></div>
+    </dl>
+    <div class="actions r" style="--d:1.3s">
+      <a class="btn btn-solid" href="#questionnaire" data-go="questionnaire">ตอบแบบสอบถาม <span class="en">Questionnaire</span><span class="arr"></span></a>
+      <a class="btn" href="#programme" data-go="programme">ดูกำหนดการ <span class="en">Programme</span><span class="arr"></span></a>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">SCROLL<i></i></div>
+</section>
+
+<!-- ============ 02 WELCOME ============ -->
+<section class="sec" id="welcome">
+  <div class="wrap">
+    <div class="sh r"><span class="no">02</span><span class="sq"></span><span class="lbl">Welcome</span><span class="ln"></span><span class="ct"><b>02</b> / 05</span></div>
+    <div class="welcome-grid">
+      <div class="r">
+        <p class="dear">Dear Doctor,</p>
+        <p class="dear-th">ยินดีต้อนรับสู่ <b>WHITE / <span class="red">RED</span></b></p>
+      </div>
+      <div class="letter r" style="--d:.15s">
+        <p>ขอบคุณที่ไว้วางใจร่วมเรียนกับเรา คุณหมอเป็นหนึ่งในผู้เข้าร่วมกลุ่มเล็กที่ได้รับการคัดเลือกสำหรับคอร์สนี้ ทีมงานตั้งใจเตรียมทุกรายละเอียดของสามวัน ตั้งแต่เนื้อหา Hands-on ไปจนถึงเครื่องดื่มในช่วงพัก ให้เหมาะกับคุณหมอแต่ละท่านมากที่สุด</p>
+        <p>ก่อนวันเรียน รบกวนคุณหมอตอบแบบสอบถามด้านล่าง ใช้เวลาประมาณ 3 นาที ข้อมูลนี้ช่วยให้เราจัดเตรียมอาหาร เครื่องดื่ม และปรับการดูแลระหว่าง Hands-on ให้ตรงกับประสบการณ์ของคุณหมอ</p>
+        <p class="en">Thank you for joining WHITE / RED. You are one of a small group of clinicians selected for this course. Before we meet, please take about three minutes to answer the questionnaire below — it helps us prepare your refreshments and tailor the hands-on sessions to your experience.</p>
+        <div class="sign"><img src="assets/logo.webp" alt="hatt. Institute of Smile Architecture" width="914" height="311" loading="lazy"><span>The course team</span></div>
+      </div>
+    </div>
+    <div class="countdown r" id="countdown">
+      <div class="cd-l">
+        <span class="cap">The course begins in</span>
+        <span class="when">Saturday 16 January 2027 · 08:30<br><span class="th">วันเสาร์ที่ 16 มกราคม 2570 · Gaysorn Urban Resort</span></span>
+      </div>
+      <div class="cd-r" aria-live="off">
+        <div><b data-cd="d">--</b><span>Days<i>วัน</i></span></div>
+        <div><b data-cd="h">--</b><span>Hours<i>ชั่วโมง</i></span></div>
+        <div><b data-cd="m">--</b><span>Minutes<i>นาที</i></span></div>
+        <div><b data-cd="s">--</b><span>Seconds<i>วินาที</i></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 PROGRAMME ============ -->
+<section class="sec" id="programme" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh r"><span class="no">03</span><span class="sq"></span><span class="lbl">Programme</span><span class="ln"></span><span class="ct"><b>03</b> / 05</span></div>
+    <div class="prog-head">
+      <div class="r">
+        <h2 class="h2">THE PROGRAMME</h2>
+        <p class="h2-th">กำหนดการ 3 วัน · 16–18 มกราคม 2570</p>
+      </div>
+      <p class="note r" style="--d:.15s">วันแรกเรียนที่ Gaysorn Urban Resort และวันที่สอง–สามเรียนที่มหาวิทยาลัยกรุงเทพธนบุรี เลือกแต่ละวันเพื่อดูอเจนดาแบบละเอียด<span class="en">Day 01 takes place at Gaysorn Urban Resort; Days 02–03 at Bangkokthonburi University. Select a day for the full agenda.</span></p>
+    </div>
+    <div class="cards" id="cards"></div>
+
+    <div class="agenda" id="agenda">
+      <div class="tabs" role="tablist" aria-label="Course days" id="tabs"></div>
+      <div class="panels" id="panels"></div>
+      <div class="legend">
+        <span><svg><use href="#i-hand"/></svg>Hands-on</span>
+        <span class="th">เวลาอาจปรับเล็กน้อยตามความเหมาะสมหน้างาน · Times may shift slightly on the day</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 INSTRUCTOR ============ -->
+<section class="sec instructor" id="instructor" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh r"><span class="no">04</span><span class="sq"></span><span class="lbl">Instructor</span><span class="ln"></span><span class="ct"><b>04</b> / 05</span></div>
+    <div class="ins">
+      <div class="r">
+        <p class="ins-the">THE</p>
+        <p class="ins-ins">INSTRUCTOR</p>
+        <h2 class="ins-name">Dr. Hattapol<br>Kumchai</h2>
+        <div class="cred"><img src="assets/credential.webp" alt="American Board of Prosthodontics seal and signature" width="480" height="140" loading="lazy"><span>American Board of Prosthodontics</span></div>
+        <p class="wr">WHITE / <span>RED</span><small>Biomimetic Smile Design</small></p>
+        <ul class="focus"><li>Smile design</li><li>Soft-tissue esthetics</li><li>Biomimetic detailing</li></ul>
+      </div>
+      <figure class="ins-art r" style="--d:.2s;margin-top:0;margin-bottom:0"><img src="assets/instructor.webp" alt="Dr. Hattapol Kumchai" width="700" height="1767" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 QUESTIONNAIRE ============ -->
+<section class="sec" id="questionnaire" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh r"><span class="no">05</span><span class="sq"></span><span class="lbl">Questionnaire</span><span class="ln"></span><span class="ct"><b>05</b> / 05</span></div>
+    <div class="qa">
+      <aside class="qa-side r">
+        <h2 class="h2">PRE-COURSE<br>QUESTIONNAIRE</h2>
+        <p class="h2-th">แบบสอบถามก่อนเข้าเรียน</p>
+        <p class="est"><i></i><span class="th">ใช้เวลาประมาณ 3 นาที</span> · 3 minutes</p>
+        <ol class="stepper" id="stepper">
+          <li data-s="1" class="on"><span><b>ผู้ตอบแบบสอบถาม</b><small>About you</small></span></li>
+          <li data-s="2"><span><b>อาหารและเครื่องดื่ม</b><small>Food &amp; drinks</small></span></li>
+          <li data-s="3"><span><b>ประสบการณ์งานวีเนียร์</b><small>Veneer experience</small></span></li>
+        </ol>
+        <div class="qa-bust" aria-hidden="true"><img src="assets/bust.webp" alt="" width="900" height="868" loading="lazy"></div>
+      </aside>
+
+      <div class="fcard r" style="--d:.15s" id="fcard">
+        <form id="qform" novalidate autocomplete="on">
+          <div class="fhead" id="fhead">
+            <div class="row"><span class="s">Step <b id="fstepNo">01</b> / 03</span><span class="t" id="fstepName">ผู้ตอบแบบสอบถาม</span></div>
+            <div class="bar"><i></i></div>
+          </div>
+          <div class="notice" id="notice"><span class="sq"></span><span id="noticeText"></span></div>
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <!-- STEP 1 -->
+          <section class="step" data-step="1" data-name="ผู้ตอบแบบสอบถาม">
+            <div class="step-intro">
+              <h3>ผู้ตอบแบบสอบถาม<small>About you</small></h3>
+              <p>กรอกชื่อและนามสกุลของคุณหมอ เพื่อให้ทีมงานทราบว่าเป็นคำตอบของท่านใด<span class="en">Please tell us your name so we know whose answers these are.</span></p>
+            </div>
+            <div class="q" style="border-top:0">
+              <div class="fields2">
+                <div class="field" data-req="text">
+                  <input id="f-first" name="firstName" type="text" placeholder=" " autocomplete="given-name" maxlength="80">
+                  <label for="f-first">ชื่อ<small>First name</small></label><i class="ul"></i>
+                  <p class="err">กรุณากรอกชื่อ · Please enter your first name</p>
+                </div>
+                <div class="field" data-req="text">
+                  <input id="f-last" name="lastName" type="text" placeholder=" " autocomplete="family-name" maxlength="80">
+                  <label for="f-last">นามสกุล<small>Last name</small></label><i class="ul"></i>
+                  <p class="err">กรุณากรอกนามสกุล · Please enter your last name</p>
+                </div>
+              </div>
+              <span class="field"><span class="hint">พิมพ์เป็นภาษาไทยหรือภาษาอังกฤษก็ได้ · Thai or English</span></span>
+            </div>
+          </section>
+
+          <!-- STEP 2 -->
+          <section class="step" data-step="2" data-name="อาหารและเครื่องดื่ม" hidden>
+            <div class="step-intro">
+              <h3>อาหารและเครื่องดื่ม<small>Food &amp; drinks</small></h3>
+              <p>แต่ละวันมี coffee break ช่วงเช้าและบ่าย และอาหารกลางวัน ทีมงานอยากจัดเตรียมให้ตรงกับสิ่งที่คุณหมอทานได้และชอบ<span class="en">Each day includes morning and afternoon coffee breaks and lunch. Tell us what suits you.</span></p>
+            </div>
+
+            <fieldset class="q" data-req="choice" data-name="drinks">
+              <legend><span class="qn">2.1</span><span class="qt">ดื่มชาหรือกาแฟได้ไหม</span><span class="qe">Can you have tea or coffee?</span></legend>
+              <div class="opts c2">
+                <label class="opt"><input type="radio" name="drinks" value="both" data-l="ได้ทั้งชาและกาแฟ · Tea & coffee"><span class="bx"></span><span class="tx"><b>ได้ทั้งชาและกาแฟ</b><small>Tea &amp; coffee</small></span></label>
+                <label class="opt"><input type="radio" name="drinks" value="tea" data-l="ชาเท่านั้น · Tea only"><span class="bx"></span><span class="tx"><b>ชาเท่านั้น</b><small>Tea only</small></span></label>
+                <label class="opt"><input type="radio" name="drinks" value="coffee" data-l="กาแฟเท่านั้น · Coffee only"><span class="bx"></span><span class="tx"><b>กาแฟเท่านั้น</b><small>Coffee only</small></span></label>
+                <label class="opt"><input type="radio" name="drinks" value="none" data-l="ไม่ดื่มทั้งสองอย่าง · Neither"><span class="bx"></span><span class="tx"><b>ไม่ดื่มทั้งสองอย่าง</b><small>Neither — caffeine-free, please</small></span></label>
+              </div>
+              <p class="err">กรุณาเลือกหนึ่งข้อ · Please choose one</p>
+            </fieldset>
+
+            <div class="cond" data-when="drinks=both|coffee"><div class="ci">
+              <fieldset class="q" data-req="choice" data-name="coffee" data-alt="coffeeOther">
+                <legend><span class="qn">2.2</span><span class="qt">ปกติดื่มกาแฟแบบไหน</span><span class="qe">How do you usually take your coffee?</span></legend>
+                <span class="multi-hint">เลือกได้มากกว่าหนึ่งข้อ · Select all that apply</span>
+                <div class="chips">
+                  <label class="opt"><input type="checkbox" name="coffee" value="americano" data-l="อเมริกาโน่ · Americano"><span class="bx"></span><span class="tx"><b>อเมริกาโน่</b><small>Americano</small></span></label>
+                  <label class="opt"><input type="checkbox" name="coffee" value="latte" data-l="ลาเต้ · Latte"><span class="bx"></span><span class="tx"><b>ลาเต้</b><small>Latte</small></span></label>
+                  <label class="opt"><input type="checkbox" name="coffee" value="cappuccino" data-l="คาปูชิโน่ · Cappuccino"><span class="bx"></span><span class="tx"><b>คาปูชิโน่</b><small>Cappuccino</small></span></label>
+                  <label class="opt"><input type="checkbox" name="coffee" value="flatwhite" data-l="แฟลตไวท์ · Flat white"><span class="bx"></span><span class="tx"><b>แฟลตไวท์</b><small>Flat white</small></span></label>
+                  <label class="opt"><input type="checkbox" name="coffee" value="espresso" data-l="เอสเปรสโซ · Espresso"><span class="bx"></span><span class="tx"><b>เอสเปรสโซ</b><small>Espresso</small></span></label>
+                  <label class="opt"><input type="checkbox" name="coffee" value="mocha" data-l="มอคค่า · Mocha"><span class="bx"></span><span class="tx"><b>มอคค่า</b><small>Mocha</small></span></label>
+                  <label class="opt"><input type="checkbox" name="coffee" value="other" data-l="อื่นๆ · Other"><span class="bx"></span><span class="tx"><b>อื่นๆ</b><small>Other</small></span></label>
+                </div>
+                <div class="cond" data-when="coffee=other"><div class="ci"><div class="field sub-field"><input id="f-coffeeOther" name="coffeeOther" type="text" placeholder=" " maxlength="200"><label for="f-coffeeOther">กาแฟแบบอื่น ระบุ<small>Please specify</small></label><i class="ul"></i></div></div></div>
+                <p class="err">กรุณาเลือกอย่างน้อยหนึ่งข้อ · Please choose at least one</p>
+              </fieldset>
+            </div></div>
+
+            <div class="cond" data-when="drinks=both|tea"><div class="ci">
+              <fieldset class="q" data-req="choice" data-name="tea" data-alt="teaOther">
+                <legend><span class="qn">2.3</span><span class="qt">ปกติดื่มชาแบบไหน</span><span class="qe">Which teas do you usually drink?</span></legend>
+                <span class="multi-hint">เลือกได้มากกว่าหนึ่งข้อ · Select all that apply</span>
+                <div class="chips">
+                  <label class="opt"><input type="checkbox" name="tea" value="green" data-l="ชาเขียว · Green tea"><span class="bx"></span><span class="tx"><b>ชาเขียว</b><small>Green tea</small></span></label>
+                  <label class="opt"><input type="checkbox" name="tea" value="matcha" data-l="มัทฉะ · Matcha"><span class="bx"></span><span class="tx"><b>มัทฉะ</b><small>Matcha</small></span></label>
+                  <label class="opt"><input type="checkbox" name="tea" value="thai" data-l="ชาไทย · Thai tea"><span class="bx"></span><span class="tx"><b>ชาไทย</b><small>Thai tea</small></span></label>
+                  <label class="opt"><input type="checkbox" name="tea" value="english" data-l="ชาดำ · English Breakfast"><span class="bx"></span><span class="tx"><b>ชาดำ</b><small>English Breakfast</small></span></label>
+                  <label class="opt"><input type="checkbox" name="tea" value="earlgrey" data-l="เอิร์ลเกรย์ · Earl Grey"><span class="bx"></span><span class="tx"><b>เอิร์ลเกรย์</b><small>Earl Grey</small></span></label>
+                  <label class="opt"><input type="checkbox" name="tea" value="oolong" data-l="ชาอู่หลง · Oolong"><span class="bx"></span><span class="tx"><b>ชาอู่หลง</b><small>Oolong</small></span></label>
+                  <label class="opt"><input type="checkbox" name="tea" value="jasmine" data-l="ชามะลิ · Jasmine"><span class="bx"></span><span class="tx"><b>ชามะลิ</b><small>Jasmine</small></span></label>
+                  <label class="opt"><input type="checkbox" name="tea" value="herbal" data-l="ชาสมุนไพร · Herbal (caffeine-free)"><span class="bx"></span><span class="tx"><b>ชาสมุนไพร</b><small>Herbal · caffeine-free</small></span></label>
+                  <label class="opt"><input type="checkbox" name="tea" value="other" data-l="อื่นๆ · Other"><span class="bx"></span><span class="tx"><b>อื่นๆ</b><small>Other</small></span></label>
+                </div>
+                <div class="cond" data-when="tea=other"><div class="ci"><div class="field sub-field"><input id="f-teaOther" name="teaOther" type="text" placeholder=" " maxlength="200"><label for="f-teaOther">ชาแบบอื่น ระบุ<small>Please specify</small></label><i class="ul"></i></div></div></div>
+                <p class="err">กรุณาเลือกอย่างน้อยหนึ่งข้อ · Please choose at least one</p>
+              </fieldset>
+            </div></div>
+
+            <div class="cond" data-when="drinks=both|tea|coffee"><div class="ci">
+              <fieldset class="q" data-req="choice" data-name="sweet">
+                <legend><span class="qn">2.4</span><span class="qt">ระดับความหวานที่ชอบ</span><span class="qe">How sweet do you like it?</span></legend>
+                <div class="opts c3 compact">
+                  <label class="opt"><input type="radio" name="sweet" value="0" data-l="ไม่หวาน · No sugar"><span class="bx"></span><span class="tx"><b>ไม่หวาน</b><small>No sugar</small></span></label>
+                  <label class="opt"><input type="radio" name="sweet" value="1" data-l="หวานน้อย · Less sweet"><span class="bx"></span><span class="tx"><b>หวานน้อย</b><small>Less sweet</small></span></label>
+                  <label class="opt"><input type="radio" name="sweet" value="2" data-l="หวานปกติ · Regular"><span class="bx"></span><span class="tx"><b>หวานปกติ</b><small>Regular</small></span></label>
+                </div>
+                <p class="err">กรุณาเลือกหนึ่งข้อ · Please choose one</p>
+              </fieldset>
+            </div></div>
+
+            <div class="cond" data-when="drinks=none"><div class="ci">
+              <fieldset class="q" data-req="choice" data-name="alt" data-alt="altOther">
+                <legend><span class="qn">2.2</span><span class="qt">อยากให้เตรียมเครื่องดื่มอะไรแทน</span><span class="qe">What would you like instead?</span></legend>
+                <span class="multi-hint">เลือกได้มากกว่าหนึ่งข้อ · Select all that apply</span>
+                <div class="chips">
+                  <label class="opt"><input type="checkbox" name="alt" value="water" data-l="น้ำเปล่า · Still water"><span class="bx"></span><span class="tx"><b>น้ำเปล่า</b><small>Still water</small></span></label>
+                  <label class="opt"><input type="checkbox" name="alt" value="sparkling" data-l="น้ำแร่โซดา · Sparkling water"><span class="bx"></span><span class="tx"><b>น้ำแร่โซดา</b><small>Sparkling</small></span></label>
+                  <label class="opt"><input type="checkbox" name="alt" value="juice" data-l="น้ำผลไม้ · Fruit juice"><span class="bx"></span><span class="tx"><b>น้ำผลไม้</b><small>Fruit juice</small></span></label>
+                  <label class="opt"><input type="checkbox" name="alt" value="herbal" data-l="ชาสมุนไพรไม่มีคาเฟอีน · Caffeine-free herbal tea"><span class="bx"></span><span class="tx"><b>ชาสมุนไพรไม่มีคาเฟอีน</b><small>Herbal tea</small></span></label>
+                  <label class="opt"><input type="checkbox" name="alt" value="chocolate" data-l="ช็อกโกแลต · Chocolate"><span class="bx"></span><span class="tx"><b>ช็อกโกแลต</b><small>Chocolate</small></span></label>
+                  <label class="opt"><input type="checkbox" name="alt" value="other" data-l="อื่นๆ · Other"><span class="bx"></span><span class="tx"><b>อื่นๆ</b><small>Other</small></span></label>
+                </div>
+                <div class="cond" data-when="alt=other"><div class="ci"><div class="field sub-field"><input id="f-altOther" name="altOther" type="text" placeholder=" " maxlength="200"><label for="f-altOther">เครื่องดื่มอื่น ระบุ<small>Please specify</small></label><i class="ul"></i></div></div></div>
+                <p class="err">กรุณาเลือกอย่างน้อยหนึ่งข้อ · Please choose at least one</p>
+              </fieldset>
+            </div></div>
+
+            <fieldset class="q" data-req="choice" data-name="dairy">
+              <legend><span class="qn">2.5</span><span class="qt">ดื่มนมได้ไหม</span><span class="qe">Can you have milk?</span></legend>
+              <div class="opts c3">
+                <label class="opt"><input type="radio" name="dairy" value="yes" data-l="ดื่มนมวัวได้ปกติ · Regular milk is fine"><span class="bx"></span><span class="tx"><b>ดื่มนมวัวได้ปกติ</b><small>Regular milk is fine</small></span></label>
+                <label class="opt"><input type="radio" name="dairy" value="plant" data-l="ขอเป็นนมทางเลือก · Plant-based milk"><span class="bx"></span><span class="tx"><b>ขอเป็นนมทางเลือก</b><small>Plant-based milk</small></span></label>
+                <label class="opt"><input type="radio" name="dairy" value="no" data-l="ไม่ดื่มนมทุกชนิด · No milk"><span class="bx"></span><span class="tx"><b>ไม่ดื่มนมทุกชนิด</b><small>No milk of any kind</small></span></label>
+              </div>
+              <div class="cond" data-when="dairy=plant"><div class="ci">
+                <div style="padding-top:18px">
+                  <span class="multi-hint" style="margin:0 0 12px">นมทางเลือกที่ชอบ (ถ้ามี) · Preferred (optional)</span>
+                  <div class="chips">
+                    <label class="opt"><input type="checkbox" name="plant" value="oat" data-l="นมโอ๊ต · Oat"><span class="bx"></span><span class="tx"><b>นมโอ๊ต</b><small>Oat</small></span></label>
+                    <label class="opt"><input type="checkbox" name="plant" value="soy" data-l="นมถั่วเหลือง · Soy"><span class="bx"></span><span class="tx"><b>นมถั่วเหลือง</b><small>Soy</small></span></label>
+                    <label class="opt"><input type="checkbox" name="plant" value="almond" data-l="นมอัลมอนด์ · Almond"><span class="bx"></span><span class="tx"><b>นมอัลมอนด์</b><small>Almond</small></span></label>
+                  </div>
+                </div>
+              </div></div>
+              <p class="err">กรุณาเลือกหนึ่งข้อ · Please choose one</p>
+            </fieldset>
+
+            <fieldset class="q" data-req="choice" data-name="allergy">
+              <legend><span class="qn">2.6</span><span class="qt">มีอาหารที่แพ้ไหม</span><span class="qe">Any food allergies?</span></legend>
+              <div class="opts c2 compact">
+                <label class="opt"><input type="radio" name="allergy" value="no" data-l="ไม่มี · None"><span class="bx"></span><span class="tx"><b>ไม่มี</b><small>None</small></span></label>
+                <label class="opt"><input type="radio" name="allergy" value="yes" data-l="มี · Yes"><span class="bx"></span><span class="tx"><b>มี</b><small>Yes</small></span></label>
+              </div>
+              <p class="err">กรุณาเลือกหนึ่งข้อ · Please choose one</p>
+            </fieldset>
+            <div class="cond" data-when="allergy=yes"><div class="ci">
+              <fieldset class="q" data-req="choice" data-name="allergen" data-alt="allergyDetail" style="border-top:0;margin-top:0;padding-top:22px">
+                <legend class="sr">Allergens</legend>
+                <span class="multi-hint" style="margin:0 0 12px">แพ้อะไรบ้าง · What are you allergic to?</span>
+                <div class="chips">
+                  <label class="opt"><input type="checkbox" name="allergen" value="shellfish" data-l="กุ้ง หอย ปู · Shellfish"><span class="bx"></span><span class="tx"><b>กุ้ง หอย ปู</b><small>Shellfish</small></span></label>
+                  <label class="opt"><input type="checkbox" name="allergen" value="fish" data-l="ปลา · Fish"><span class="bx"></span><span class="tx"><b>ปลา</b><small>Fish</small></span></label>
+                  <label class="opt"><input type="checkbox" name="allergen" value="peanut" data-l="ถั่วลิสง · Peanuts"><span class="bx"></span><span class="tx"><b>ถั่วลิสง</b><small>Peanuts</small></span></label>
+                  <label class="opt"><input type="checkbox" name="allergen" value="treenut" data-l="ถั่วเปลือกแข็ง · Tree nuts"><span class="bx"></span><span class="tx"><b>ถั่วเปลือกแข็ง</b><small>Tree nuts</small></span></label>
+                  <label class="opt"><input type="checkbox" name="allergen" value="egg" data-l="ไข่ · Egg"><span class="bx"></span><span class="tx"><b>ไข่</b><small>Egg</small></span></label>
+                  <label class="opt"><input type="checkbox" name="allergen" value="milk" data-l="นมวัว · Milk"><span class="bx"></span><span class="tx"><b>นมวัว</b><small>Milk</small></span></label>
+                  <label class="opt"><input type="checkbox" name="allergen" value="gluten" data-l="แป้งสาลี / กลูเตน · Wheat / gluten"><span class="bx"></span><span class="tx"><b>แป้งสาลี / กลูเตน</b><small>Gluten</small></span></label>
+                  <label class="opt"><input type="checkbox" name="allergen" value="soy" data-l="ถั่วเหลือง · Soy"><span class="bx"></span><span class="tx"><b>ถั่วเหลือง</b><small>Soy</small></span></label>
+                  <label class="opt"><input type="checkbox" name="allergen" value="sesame" data-l="งา · Sesame"><span class="bx"></span><span class="tx"><b>งา</b><small>Sesame</small></span></label>
+                </div>
+                <div class="field sub-field"><input id="f-allergyDetail" name="allergyDetail" type="text" placeholder=" " maxlength="400"><label for="f-allergyDetail">อื่นๆ / รายละเอียด เช่น ความรุนแรง<small>Other or details</small></label><i class="ul"></i></div>
+                <p class="err">กรุณาระบุสิ่งที่แพ้ · Please tell us what you're allergic to</p>
+              </fieldset>
+            </div></div>
+
+            <fieldset class="q" data-req="choice" data-name="diet">
+              <legend><span class="qn">2.7</span><span class="qt">มีข้อจำกัดเรื่องการทานอาหารไหม</span><span class="qe">Any dietary requirements?</span></legend>
+              <div class="opts c2 compact">
+                <label class="opt"><input type="radio" name="diet" value="no" data-l="ไม่มี · None"><span class="bx"></span><span class="tx"><b>ไม่มี</b><small>None</small></span></label>
+                <label class="opt"><input type="radio" name="diet" value="yes" data-l="มี · Yes"><span class="bx"></span><span class="tx"><b>มี</b><small>Yes</small></span></label>
+              </div>
+              <p class="err">กรุณาเลือกหนึ่งข้อ · Please choose one</p>
+            </fieldset>
+            <div class="cond" data-when="diet=yes"><div class="ci">
+              <fieldset class="q" data-req="choice" data-name="dietItem" data-alt="dietDetail" style="border-top:0;margin-top:0;padding-top:22px">
+                <legend class="sr">Dietary requirements</legend>
+                <span class="multi-hint" style="margin:0 0 12px">ข้อจำกัดแบบไหน · Which apply?</span>
+                <div class="chips">
+                  <label class="opt"><input type="checkbox" name="dietItem" value="vegetarian" data-l="มังสวิรัติ · Vegetarian"><span class="bx"></span><span class="tx"><b>มังสวิรัติ</b><small>Vegetarian</small></span></label>
+                  <label class="opt"><input type="checkbox" name="dietItem" value="vegan" data-l="วีแกน · Vegan"><span class="bx"></span><span class="tx"><b>วีแกน</b><small>Vegan</small></span></label>
+                  <label class="opt"><input type="checkbox" name="dietItem" value="jay" data-l="อาหารเจ · Jay"><span class="bx"></span><span class="tx"><b>อาหารเจ</b><small>Jay</small></span></label>
+                  <label class="opt"><input type="checkbox" name="dietItem" value="halal" data-l="ฮาลาล · Halal"><span class="bx"></span><span class="tx"><b>ฮาลาล</b><small>Halal</small></span></label>
+                  <label class="opt"><input type="checkbox" name="dietItem" value="nobeef" data-l="ไม่ทานเนื้อวัว · No beef"><span class="bx"></span><span class="tx"><b>ไม่ทานเนื้อวัว</b><small>No beef</small></span></label>
+                  <label class="opt"><input type="checkbox" name="dietItem" value="nopork" data-l="ไม่ทานหมู · No pork"><span class="bx"></span><span class="tx"><b>ไม่ทานหมู</b><small>No pork</small></span></label>
+                  <label class="opt"><input type="checkbox" name="dietItem" value="noseafood" data-l="ไม่ทานอาหารทะเล · No seafood"><span class="bx"></span><span class="tx"><b>ไม่ทานอาหารทะเล</b><small>No seafood</small></span></label>
+                  <label class="opt"><input type="checkbox" name="dietItem" value="nospicy" data-l="ไม่ทานเผ็ด · No spicy food"><span class="bx"></span><span class="tx"><b>ไม่ทานเผ็ด</b><small>No spicy food</small></span></label>
+                </div>
+                <div class="field sub-field"><input id="f-dietDetail" name="dietDetail" type="text" placeholder=" " maxlength="400"><label for="f-dietDetail">อื่นๆ / รายละเอียดเพิ่มเติม<small>Other or details</small></label><i class="ul"></i></div>
+                <p class="err">กรุณาระบุข้อจำกัด · Please tell us your requirement</p>
+              </fieldset>
+            </div></div>
+          </section>
+
+          <!-- STEP 3 -->
+          <section class="step" data-step="3" data-name="ประสบการณ์งานวีเนียร์" hidden>
+            <div class="step-intro">
+              <h3>ประสบการณ์งานวีเนียร์<small>Your veneer experience</small></h3>
+              <p>ข้อมูลส่วนนี้ช่วยให้อาจารย์และทีมงานปรับเนื้อหาและการดูแลระหว่าง Hands-on ให้เหมาะกับคุณหมอแต่ละท่าน<span class="en">This helps the instructor tailor the hands-on sessions to each participant.</span></p>
+            </div>
+
+            <fieldset class="q" data-req="choice" data-name="veneer">
+              <legend><span class="qn">3.1</span><span class="qt">เคยทำวีเนียร์ให้คนไข้มาก่อนไหม</span><span class="qe">Have you done veneer cases before?</span></legend>
+              <div class="opts c2 compact">
+                <label class="opt"><input type="radio" name="veneer" value="yes" data-l="เคย · Yes"><span class="bx"></span><span class="tx"><b>เคย</b><small>Yes</small></span></label>
+                <label class="opt"><input type="radio" name="veneer" value="no" data-l="ยังไม่เคย · Not yet"><span class="bx"></span><span class="tx"><b>ยังไม่เคย</b><small>Not yet</small></span></label>
+              </div>
+              <p class="err">กรุณาเลือกหนึ่งข้อ · Please choose one</p>
+            </fieldset>
+
+            <div class="cond" data-when="veneer=yes"><div class="ci">
+              <fieldset class="q" data-req="choice" data-name="years">
+                <legend><span class="qn">3.2</span><span class="qt">ทำวีเนียร์มาแล้วกี่ปี</span><span class="qe">How many years of veneer experience?</span></legend>
+                <div class="opts c5 compact pills">
+                  <label class="opt"><input type="radio" name="years" value="lt1" data-l="น้อยกว่า 1 ปี · < 1 year"><span class="bx"></span><span class="tx"><b>น้อยกว่า 1 ปี</b><small>&lt; 1 year</small></span></label>
+                  <label class="opt"><input type="radio" name="years" value="1-2" data-l="1–2 ปี · 1–2 years"><span class="bx"></span><span class="tx"><b>1–2 ปี</b><small>1–2 years</small></span></label>
+                  <label class="opt"><input type="radio" name="years" value="3-5" data-l="3–5 ปี · 3–5 years"><span class="bx"></span><span class="tx"><b>3–5 ปี</b><small>3–5 years</small></span></label>
+                  <label class="opt"><input type="radio" name="years" value="6-10" data-l="6–10 ปี · 6–10 years"><span class="bx"></span><span class="tx"><b>6–10 ปี</b><small>6–10 years</small></span></label>
+                  <label class="opt"><input type="radio" name="years" value="10+" data-l="มากกว่า 10 ปี · 10+ years"><span class="bx"></span><span class="tx"><b>มากกว่า 10 ปี</b><small>10+ years</small></span></label>
+                </div>
+                <p class="err">กรุณาเลือกหนึ่งข้อ · Please choose one</p>
+              </fieldset>
+
+              <fieldset class="q scale-q" data-req="choice" data-name="cases">
+                <legend><span class="qn">3.3</span><span class="qt">จำนวนเคสวีเนียร์ที่ทำมาแล้วโดยประมาณ</span><span class="qe">Approximate number of veneer cases</span></legend>
+                <div class="scale" id="caseScale">
+                  <span class="track"><i></i></span>
+                  <label class="opt"><input type="radio" name="cases" value="0" data-l="น้อยกว่า 5 เคส · < 5 cases"><span class="bx"></span><span class="tx"><b>&lt; 5</b><small>cases</small></span></label>
+                  <label class="opt"><input type="radio" name="cases" value="1" data-l="5–10 เคส · 5–10 cases"><span class="bx"></span><span class="tx"><b>5–10</b><small>cases</small></span></label>
+                  <label class="opt"><input type="radio" name="cases" value="2" data-l="11–50 เคส · 11–50 cases"><span class="bx"></span><span class="tx"><b>11–50</b><small>cases</small></span></label>
+                  <label class="opt"><input type="radio" name="cases" value="3" data-l="51–100 เคส · 51–100 cases"><span class="bx"></span><span class="tx"><b>51–100</b><small>cases</small></span></label>
+                  <label class="opt"><input type="radio" name="cases" value="4" data-l="101–200 เคส · 101–200 cases"><span class="bx"></span><span class="tx"><b>101–200</b><small>cases</small></span></label>
+                  <label class="opt"><input type="radio" name="cases" value="5" data-l="201–300 เคส · 201–300 cases"><span class="bx"></span><span class="tx"><b>201–300</b><small>cases</small></span></label>
+                  <label class="opt"><input type="radio" name="cases" value="6" data-l="301–500 เคส · 301–500 cases"><span class="bx"></span><span class="tx"><b>301–500</b><small>cases</small></span></label>
+                  <label class="opt"><input type="radio" name="cases" value="7" data-l="501–1,000 เคส · 501–1,000 cases"><span class="bx"></span><span class="tx"><b>501–1,000</b><small>cases</small></span></label>
+                  <label class="opt"><input type="radio" name="cases" value="8" data-l="มากกว่า 1,000 เคส · 1,000+ cases"><span class="bx"></span><span class="tx"><b>1,000+</b><small>cases</small></span></label>
+                </div>
+                <p class="err">กรุณาเลือกจำนวนเคส · Please choose a range</p>
+              </fieldset>
+
+              <div class="q">
+                <div class="legend-l"><span class="qn">3.4 – 3.6</span><span class="qt">แล็บ วัสดุ และซีเมนต์ที่ใช้เป็นประจำ</span><span class="qe">Your usual lab, material and cement</span></div>
+                <div class="field" data-req="text">
+                  <input id="f-lab" name="lab" type="text" placeholder=" " maxlength="200">
+                  <label for="f-lab">Dental lab ที่ส่งงานเป็นประจำ<small>Regular lab</small></label><i class="ul"></i>
+                  <p class="err">กรุณากรอกชื่อแล็บ (ถ้าไม่แน่ใจ พิมพ์ "ไม่แน่ใจ") · Please enter your lab</p>
+                </div>
+                <div class="field" data-req="text">
+                  <input id="f-material" name="material" type="text" placeholder=" " maxlength="200" list="dl-material">
+                  <label for="f-material">วัสดุวีเนียร์ที่ใช้ประจำ (ยี่ห้อ)<small>Material / brand</small></label><i class="ul"></i>
+                  <p class="err">กรุณากรอกวัสดุที่ใช้ · Please enter the material you use</p>
+                </div>
+                <div class="field" data-req="text">
+                  <input id="f-cement" name="cement" type="text" placeholder=" " maxlength="200" list="dl-cement">
+                  <label for="f-cement">ซีเมนต์ยึดวีเนียร์ที่ใช้ประจำ (ยี่ห้อ)<small>Cement / brand</small></label><i class="ul"></i>
+                  <p class="err">กรุณากรอกซีเมนต์ที่ใช้ · Please enter the cement you use</p>
+                </div>
+                <span class="field"><span class="hint">พิมพ์เองหรือเลือกจากรายการแนะนำได้ · Type freely or pick a suggestion</span></span>
+              </div>
+            </div></div>
+
+            <fieldset class="q" data-req="choice" data-name="coursesYN">
+              <legend><span class="qn">3.7</span><span class="qt">เคยเข้าคอร์สวีเนียร์มาก่อนไหม</span><span class="qe">Have you attended veneer courses before?</span></legend>
+              <div class="opts c2 compact">
+                <label class="opt"><input type="radio" name="coursesYN" value="yes" data-l="เคย · Yes"><span class="bx"></span><span class="tx"><b>เคย</b><small>Yes</small></span></label>
+                <label class="opt"><input type="radio" name="coursesYN" value="no" data-l="ยังไม่เคย · Not yet"><span class="bx"></span><span class="tx"><b>ยังไม่เคย</b><small>Not yet</small></span></label>
+              </div>
+              <div class="cond" data-when="coursesYN=yes"><div class="ci">
+                <div class="field" data-req="text" style="margin-top:18px">
+                  <textarea id="f-courses" name="courses" placeholder=" " maxlength="1500" rows="3"></textarea>
+                  <label for="f-courses">คอร์สอะไรบ้าง (ชื่อคอร์ส / ผู้สอน / ปี)<small>Which courses?</small></label>
+                  <p class="err">กรุณาระบุคอร์สที่เคยเรียน · Please list the courses</p>
+                </div>
+              </div></div>
+              <p class="err">กรุณาเลือกหนึ่งข้อ · Please choose one</p>
+            </fieldset>
+
+            <fieldset class="q" data-req="choice" data-name="digital">
+              <legend><span class="qn">3.8</span><span class="qt">คุ้นเคยกับงานดิจิทัล (Digital workflow) แค่ไหน</span><span class="qe">How familiar are you with digital dentistry?</span></legend>
+              <div class="opts c4 compact">
+                <label class="opt"><input type="radio" name="digital" value="0" data-l="ยังไม่คุ้นเคย · Not yet"><span class="bx"></span><span class="tx"><b>ยังไม่คุ้นเคย</b><small>Not yet</small></span></label>
+                <label class="opt"><input type="radio" name="digital" value="1" data-l="พื้นฐาน · Basic"><span class="bx"></span><span class="tx"><b>พื้นฐาน</b><small>Basic</small></span></label>
+                <label class="opt"><input type="radio" name="digital" value="2" data-l="คุ้นเคย · Comfortable"><span class="bx"></span><span class="tx"><b>คุ้นเคย</b><small>Comfortable</small></span></label>
+                <label class="opt"><input type="radio" name="digital" value="3" data-l="ใช้เป็นประจำ · Daily use"><span class="bx"></span><span class="tx"><b>ใช้เป็นประจำ</b><small>Daily use</small></span></label>
+              </div>
+              <p class="err">กรุณาเลือกหนึ่งข้อ · Please choose one</p>
+            </fieldset>
+
+            <fieldset class="q" data-req="choice" data-name="scanner">
+              <legend><span class="qn">3.9</span><span class="qt">ใช้ Intraoral scanner เป็นประจำไหม</span><span class="qe">Do you use an intraoral scanner routinely?</span></legend>
+              <div class="opts c3 compact">
+                <label class="opt"><input type="radio" name="scanner" value="yes" data-l="ใช้เป็นประจำ · Routinely"><span class="bx"></span><span class="tx"><b>ใช้เป็นประจำ</b><small>Routinely</small></span></label>
+                <label class="opt"><input type="radio" name="scanner" value="some" data-l="ใช้บ้าง · Sometimes"><span class="bx"></span><span class="tx"><b>ใช้บ้าง</b><small>Sometimes</small></span></label>
+                <label class="opt"><input type="radio" name="scanner" value="no" data-l="ไม่ได้ใช้ · No"><span class="bx"></span><span class="tx"><b>ไม่ได้ใช้</b><small>No</small></span></label>
+              </div>
+              <div class="cond" data-when="scanner=yes|some"><div class="ci">
+                <div class="field sub-field"><input id="f-scannerBrand" name="scannerBrand" type="text" placeholder=" " maxlength="200" list="dl-scanner"><label for="f-scannerBrand">สแกนเนอร์ที่ใช้ (ยี่ห้อ / รุ่น)<small>Brand · optional</small></label><i class="ul"></i></div>
+              </div></div>
+              <p class="err">กรุณาเลือกหนึ่งข้อ · Please choose one</p>
+            </fieldset>
+
+            <div class="q">
+              <div class="legend-l"><span class="qn">3.10</span><span class="qt">สิ่งที่อยากได้จากคอร์สนี้ หรือข้อความถึงทีมงาน <span class="qh">(ถ้ามี)</span></span><span class="qe">Anything you'd like us to know — optional</span></div>
+              <div class="field">
+                <textarea id="f-note" name="note" placeholder=" " maxlength="1500" rows="3"></textarea>
+                <label for="f-note">พิมพ์ข้อความ<small>Your note</small></label>
+              </div>
+            </div>
+          </section>
+
+          <div class="fnav">
+            <button type="button" class="back" id="backBtn" hidden><span class="arr"></span>ย้อนกลับ</button>
+            <button type="button" class="btn btn-solid" id="nextBtn">ถัดไป <span class="en">Next</span><span class="arr"></span></button>
+          </div>
+          <div class="send-err" id="sendErr">ส่งไม่สำเร็จ กรุณาตรวจสอบอินเทอร์เน็ตแล้วกดส่งอีกครั้ง คำตอบของคุณหมอยังอยู่ครบ · Couldn't send — please check your connection and try again.</div>
+          <p class="privacy">ข้อมูลนี้ใช้เพื่อจัดเตรียมคอร์สเท่านั้น และเห็นเฉพาะทีมงาน<span class="en">Your answers are used only to prepare the course and are seen only by our team.</span></p>
+        </form>
+
+        <div class="thanks" id="thanks" hidden aria-live="polite">
+          <div class="mark"><i></i>Received</div>
+          <h3>THANK YOU</h3>
+          <p class="hi" id="thanksHi">ขอบคุณ คุณหมอ</p>
+          <p>ทีมงานได้รับคำตอบเรียบร้อยแล้ว และจะนำไปจัดเตรียมอาหาร เครื่องดื่ม และการดูแลระหว่าง Hands-on ให้เหมาะกับคุณหมอ<span class="en">We've received your answers and will use them to prepare your refreshments and hands-on sessions.</span></p>
+          <dl class="recap" id="recap"></dl>
+          <p>แล้วพบกันวันเสาร์ที่ 16 มกราคม 2570 เวลา 08:30 น. ที่ Gaysorn Urban Resort<span class="en">See you on Saturday 16 January 2027, 08:30, at Gaysorn Urban Resort.</span></p>
+          <div class="cal">
+            <span class="cap">Save the dates · บันทึกลงปฏิทิน</span>
+            <div class="cal-links" id="calLinks"></div>
+          </div>
+          <button type="button" class="btn again" id="editBtn">แก้ไขคำตอบ <span class="en">Edit answers</span><span class="arr"></span></button>
+        </div>
+
+        <div class="sending" id="sending"><div class="ln"></div><span>Sending</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><img src="assets/logo.webp" alt="hatt. Institute of Smile Architecture" width="914" height="311" loading="lazy"></div>
+      <div><h5>Course</h5><p>WHITE / RED<br>Advanced Biomimetic Smile Architecture</p></div>
+      <div><h5>Dates</h5><p>16–18 January 2027<br><span class="th">16–18 มกราคม 2570</span></p></div>
+      <div><h5>Venues</h5><p>Gaysorn Urban Resort<br>Bangkokthonburi University</p></div>
+    </div>
+    <div class="foot-bot"><span>Hatt’s / Course programme</span><button type="button" class="totop" data-go="top">Back to top ↑</button><span>© 2026 hatt. Institute of Smile Architecture</span></div>
+  </div>
+</footer>
+
+<datalist id="dl-material">
+  <option value="IPS e.max Press (Ivoclar)"><option value="IPS e.max CAD (Ivoclar)"><option value="IPS Empress (Ivoclar)"><option value="Feldspathic porcelain"><option value="GC Initial LiSi Press"><option value="Celtra Press (Dentsply Sirona)"><option value="CEREC Tessera (Dentsply Sirona)"><option value="VITA Suprinity"><option value="Composite (direct)">
+</datalist>
+<datalist id="dl-cement">
+  <option value="Variolink Esthetic LC (Ivoclar)"><option value="RelyX Veneer (3M / Solventum)"><option value="NX3 Nexus (Kerr)"><option value="Choice 2 (BISCO)"><option value="Panavia V5 (Kuraray Noritake)"><option value="G-CEM Veneer (GC)"><option value="Calibra Veneer (Dentsply Sirona)"><option value="Preheated composite">
+</datalist>
+<datalist id="dl-scanner">
+  <option value="3Shape TRIOS"><option value="Medit"><option value="iTero (Align)"><option value="Primescan (Dentsply Sirona)"><option value="Carestream / DEXIS"><option value="Shining 3D Aoralscan"><option value="Planmeca Emerald">
+</datalist>
+
+<div class="toast" id="toast"><span class="sq"></span><span id="toastText"></span></div>
+
+<script>
+/* Apps Script web-app URL (hatts.vision). Answers go to the Google Sheet + Gmail label. */
+const API = 'https://script.google.com/macros/s/AKfycbyegWu9QzXfYpUs7xQH9r_wCMOa5t4AMSPScspi2_uOEJNFe-9AnrwoIUmkrsPH2Jw73Q/exec';
+
+/* ---------------- programme data (from HATT'S course programme PDF) ---------------- */
+const DAYS = [
+  { n:'01', key:'white', lead:'Designing the', word:'WHITE', red:false, wkTh:'เสาร์', wkEn:'Sat', date:'16 Jan 2027', dateTh:'เสาร์ 16 ม.ค. 2570',
+    venue:'Gaysorn Urban Resort', venueTh:'เกษร เออร์เบิน รีสอร์ท', map:'https://www.google.com/maps/search/?api=1&query=Gaysorn+Urban+Resort+Bangkok',
+    hours:'08:30–17:30', img:'assets/day1.webp', iw:590, ih:1483, cal:['20270116T013000Z','20270116T103000Z'],
+    am:[
+      ['08:30–09:15','', 'Introduction to Smile Design','Principles of smile design and White Architecture.'],
+      ['09:15–10:15','', 'Brain-Eye-Hand: White Architecture','Facially driven design; understanding the true smile frame, smile arch and proper tooth proportions.'],
+      ['10:15–10:45','', 'Detailing & Refining the White','White correction drawing workshop and laboratory communication.'],
+      ['10:45–11:00','coffee'],
+      ['11:00–12:00','Hands-on','Direct Smile Design','Direct design with flowable composite and reshaping by the designer.'],
+      ['12:00–12:30','Hands-on','Smilecloud Part 1',''],
+      ['12:30–13:15','lunch']
+    ],
+    pm:[
+      ['13:15–14:15','Lecture','Preparation, Scanning Strategy & Temporization','Basic veneer preparation, preparation in subtractive cases, preparation in cases with an altered vertical dimension, scanning strategies, one-step and two-step temporization, temporary veneer staining.'],
+      ['14:15–14:30','coffee'],
+      ['14:30–15:15','Hands-on','Reductive Design','Recontouring bulky designs on printed models.'],
+      ['15:15–15:40','Hands-on','Temporary Veneer Staining',''],
+      ['15:40–16:40','Hands-on','Smilecloud Part 2',''],
+      ['16:40–17:30','Discussion','Real-case Roundtable Discussion & Q&A','']
+    ]},
+  { n:'02', key:'red', lead:'Integrating the', word:'RED', red:true, wkTh:'อาทิตย์', wkEn:'Sun', date:'17 Jan 2027', dateTh:'อาทิตย์ 17 ม.ค. 2570',
+    venue:'Bangkokthonburi University', venueTh:'มหาวิทยาลัยกรุงเทพธนบุรี', map:'https://www.google.com/maps/search/?api=1&query=Bangkokthonburi+University',
+    hours:'09:00–16:45', img:'assets/day2.webp', iw:640, ih:1255, cal:['20270117T020000Z','20270117T094500Z'],
+    am:[
+      ['09:00–10:00','Lecture','Introduction to RED & RED Design','Importance of RED; biological considerations; case selection; gingivectomy key points; open-flap crown lengthening.'],
+      ['10:00–10:15','coffee'],
+      ['10:15–10:45','Lecture','Digital Planning & Gingivectomy Guide Workflow','Smilecloud 3DNA measurement and planning for RED design; flapless crown lengthening and piezosurgery; case selection by bone thickness; laboratory instructions, guide design checks and guide use.'],
+      ['10:45–11:30','Hands-on','Laser Demonstration','Practice on pig heads with MINI gingivectomy guides.'],
+      ['11:30–12:30','lunch']
+    ],
+    pm:[
+      ['12:30–14:00','Hands-on / phantom head','Guided Gingivectomy, Mock-up & Preparation','Digital gingivectomy guide; mock-up; preparation through mock-up; SMART preparation evaluation'],
+      ['14:00–14:20','Hands-on / phantom head','Retraction & Scanning','Cord placement, retraction paste and scanning practice.'],
+      ['14:20–15:00','Hands-on / phantom head','Veneer Temporization','Two-step: removal and reattachment | One-step: the classic'],
+      ['15:00–15:15','coffee'],
+      ['15:15–15:45','Hands-on / phantom head','Temporary Veneer Removal',''],
+      ['15:45–16:45','Discussion','Roundtable Discussion & Q&A','Review the practical workflow, difficulties encountered and case questions.']
+    ]},
+  { n:'03', key:'details', lead:'The final', word:'DETAILS', red:false, wkTh:'จันทร์', wkEn:'Mon', date:'18 Jan 2027', dateTh:'จันทร์ 18 ม.ค. 2570',
+    venue:'Bangkokthonburi University', venueTh:'มหาวิทยาลัยกรุงเทพธนบุรี', map:'https://www.google.com/maps/search/?api=1&query=Bangkokthonburi+University',
+    hours:'09:00–17:30', img:'assets/day3.webp', iw:541, ih:1530, cal:['20270118T020000Z','20270118T103000Z'],
+    am:[
+      ['09:00–09:30','', 'Day 1-2 Review & Wrap-up','Smile design, soft-tissue design, preparation and temporization.'],
+      ['09:30–10:15','Lecture','Biomimetic Microesthetics: Form & Texture','Tooth form, surface texture and the details that create a natural appearance.'],
+      ['10:15–10:30','coffee'],
+      ['10:30–11:15','Hands-on','Smile Arch Recontouring','Refine veneer form and individual details.'],
+      ['11:15–12:45','Hands-on','Final Veneer Recontouring','Refine veneer form and individual details.'],
+      ['12:45–13:45','lunch']
+    ],
+    pm:[
+      ['13:45–16:00','Hands-on / phantom head','Veneer Try-in, Cementation & Final Human Touch','Veneer try-in, Cementation, Final detailing, finishing and polishing after cementation'],
+      ['16:00–16:15','coffee'],
+      ['16:15–16:30','Hands-on / continued','Final Human Touch','Complete final detailing, finishing and polishing.'],
+      ['16:30–17:30','Discussion','Final Roundtable Discussion & Q&A','Case discussion, remaining questions and course wrap-up.']
+    ]}
+];
+
+const $ = (s, el=document) => el.querySelector(s);
+const $$ = (s, el=document) => [...el.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const icon = id => `<svg aria-hidden="true"><use href="#i-${id}"/></svg>`;
+
+/* ---------------- hero title ---------------- */
+(function(){
+  const t = $('#title');
+  const parts = [['WHITE','w'],['/','sl'],['RED','rd']];
+  let i = 0, html = '';
+  parts.forEach(([txt, cls]) => {
+    html += `<span class="${cls}" aria-hidden="true">` + [...txt].map(ch => `<span class="ch" style="transition-delay:${(.35 + i++ * .07).toFixed(2)}s">${ch}</span>`).join('') + '</span>';
+  });
+  t.innerHTML = html;
+  const img = $('#heroImg');
+  const go = () => { img.classList.add('on'); t.classList.add('go'); $$('.hero .r').forEach(el => el.classList.add('in')); };
+  (document.fonts && document.fonts.ready ? Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 900))]) : Promise.resolve()).then(() => requestAnimationFrame(go));
+})();
+
+/* ---------------- programme render ---------------- */
+function countKinds(d){
+  const all = d.am.concat(d.pm).filter(s => s.length > 2);
+  return { hands: all.filter(s => /hands/i.test(s[1])).length, lect: all.filter(s => /lecture/i.test(s[1])).length, disc: all.filter(s => /discussion/i.test(s[1])).length, total: all.length };
+}
+function itemHTML(s){
+  if (s.length === 2){
+    const coffee = s[1] === 'coffee';
+    return `<li class="brk"><div class="tm">${s[0]}</div><div><div class="bt">${coffee ? 'Coffee break' : 'Lunch break'}</div>${coffee ? '<div class="bn">เครื่องดื่มเตรียมตามแบบสอบถามของคุณหมอ</div>' : ''}</div></li>`;
+  }
+  const hands = /hands/i.test(s[1]);
+  const tag = s[1] ? `<span class="tag">${hands ? icon('hand') : ''}${esc(s[1])}</span>` : '';
+  return `<li class="${hands ? 'hands' : ''}"><div class="tm">${s[0]}${tag}</div><div><h4>${esc(s[2])}</h4>${s[3] ? `<p>${esc(s[3])}</p>` : ''}</div><div class="tg">${tag}</div></li>`;
+}
+function renderProgramme(){
+  $('#cards').innerHTML = DAYS.map((d, i) => `
+    <button class="card r" style="--d:${i * .12}s" data-day="${i}" aria-label="Day ${d.n} — ${d.lead} ${d.word}, ${d.date}">
+      <span class="art"><img src="${d.img}" alt="" width="${d.iw}" height="${d.ih}" loading="lazy"></span>
+      <span class="top"><span>Day <b>${d.n}</b></span><span>${d.wkEn} · ${d.date}</span></span>
+      <span class="ct">
+        <span class="lead" style="display:block">${d.lead}</span>
+        <span class="word ${d.red ? 'rd' : ''}" style="display:block">${d.word}</span>
+        <span class="meta">
+          <span style="display:flex;gap:10px;align-items:center">${icon('cal')}<span>${d.dateTh}</span></span>
+          <span style="display:flex;gap:10px;align-items:center">${icon('clock')}<span>${d.hours}</span></span>
+          <span style="display:flex;gap:10px;align-items:center">${icon('pin')}<span>${d.venue}</span></span>
+        </span>
+        <span class="go">ดูอเจนดา · Agenda<span class="arr"></span></span>
+      </span>
+    </button>`).join('');
+
+  $('#tabs').innerHTML = DAYS.map((d, i) => `
+    <button class="tab" role="tab" id="tab-${i}" aria-controls="panel-${i}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" data-day="${i}">
+      <span class="d">Day ${d.n}</span><span class="w">${d.word.charAt(0) + d.word.slice(1).toLowerCase()}</span><span class="dt">${d.wkEn} ${d.date}</span>
+    </button>`).join('');
+
+  $('#panels').innerHTML = DAYS.map((d, i) => {
+    const k = countKinds(d);
+    return `
+    <div class="panel" role="tabpanel" id="panel-${i}" aria-labelledby="tab-${i}" ${i ? 'hidden' : ''}>
+      <div class="dp">
+        <div>
+          <div class="dp-head">
+            <div class="k"><span>Day ${d.n}</span><span>${d.wkEn} · ${d.date}</span></div>
+            <p class="lead">${d.lead}</p>
+            <p class="big ${d.red ? 'rd' : ''}">${d.word}</p>
+            <div class="dp-meta">
+              <span>${icon('pin')}<a href="${d.map}" target="_blank" rel="noopener">${d.venue}</a></span>
+              <span>${icon('clock')}${d.hours}</span>
+              <span class="th" style="letter-spacing:0;text-transform:none">${icon('cal')}${d.dateTh}</span>
+            </div>
+            <div class="dp-stats"><span><b>${k.hands}</b>Hands-on</span>${k.lect ? `<span><b>${k.lect}</b>Lecture${k.lect > 1 ? 's' : ''}</span>` : ''}<span><b>${k.disc}</b>Roundtable</span></div>
+          </div>
+          <div class="half"><h3>Morning</h3><ul class="ag">${d.am.map(itemHTML).join('')}</ul></div>
+          <div class="half"><h3>Afternoon</h3><ul class="ag">${d.pm.map(itemHTML).join('')}</ul></div>
+        </div>
+        <figure class="dp-art" style="margin:0"><img src="${d.img}" alt="" width="${d.iw}" height="${d.ih}" loading="lazy"><figcaption>Day ${d.n} / ${d.word}</figcaption></figure>
+      </div>
+    </div>`;
+  }).join('');
+}
+renderProgramme();
+
+function selectDay(i, focus){
+  $$('.tab').forEach((t, j) => { const on = i === j; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; if (on && focus) t.focus(); });
+  $$('.panel').forEach((p, j) => { p.hidden = i !== j; });
+}
+$('#tabs').addEventListener('click', e => { const t = e.target.closest('.tab'); if (!t) return; selectDay(+t.dataset.day); const top = $('#agenda').getBoundingClientRect().top + scrollY - (parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hdr')) || 64) + 2; if (scrollY > top) scrollTo({ top, behavior: 'smooth' }); });
+$('#tabs').addEventListener('keydown', e => { const cur = $$('.tab').findIndex(t => t.getAttribute('aria-selected') === 'true'); if (e.key === 'ArrowRight') selectDay((cur + 1) % 3, true); if (e.key === 'ArrowLeft') selectDay((cur + 2) % 3, true); });
+$('#cards').addEventListener('click', e => { const c = e.target.closest('.card'); if (!c) return; selectDay(+c.dataset.day); goTo('agenda'); });
+
+/* ---------------- navigation, header, reveal ---------------- */
+function goTo(id){
+  const el = id === 'top' ? document.body : document.getElementById(id);
+  if (!el) return;
+  const off = id === 'top' ? 0 : el.getBoundingClientRect().top + scrollY - 70;
+  scrollTo({ top: Math.max(0, off), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+document.addEventListener('click', e => { const a = e.target.closest('[data-go]'); if (!a) return; e.preventDefault(); goTo(a.dataset.go); });
+
+const hdr = $('#hdr');
+let ticking = false;
+function onScroll(){
+  const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+  hdr.classList.toggle('scrolled', y > 30);
+  hdr.style.setProperty('--p', max > 0 ? (y / max).toFixed(4) : 0);
+  ticking = false;
+}
+addEventListener('scroll', () => { if (!ticking){ ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+onScroll();
+
+const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: .08 });
+$$('.r').forEach(el => { if (!el.closest('.hero')) io.observe(el); });
+
+const navLinks = $$('.nav a');
+const spy = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) navLinks.forEach(a => a.classList.toggle('on', a.dataset.go === en.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
+['welcome','programme','instructor','questionnaire'].forEach(id => spy.observe(document.getElementById(id)));
+
+/* ---------------- countdown ---------------- */
+(function(){
+  const target = Date.UTC(2027, 0, 16, 1, 30); // 08:30 Bangkok
+  const el = k => $(`[data-cd="${k}"]`);
+  const pad = n => String(n).padStart(2, '0');
+  function tick(){
+    let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+    if (s === 0){ $('#countdown .cap').textContent = 'The course is in session'; }
+    el('d').textContent = pad(Math.floor(s / 86400)); s %= 86400;
+    el('h').textContent = pad(Math.floor(s / 3600)); s %= 3600;
+    el('m').textContent = pad(Math.floor(s / 60));
+    el('s').textContent = pad(s % 60);
+  }
+  tick(); setInterval(tick, 1000);
+})();
+
+/* ---------------- questionnaire ---------------- */
+const form = $('#qform');
+const STEPS = 3;
+const STEP_NAMES = ['ผู้ตอบแบบสอบถาม','อาหารและเครื่องดื่ม','ประสบการณ์งานวีเนียร์'];
+let step = 1;
+const LS = { draft: 'wr-q-draft-v1', rid: 'wr-q-rid', done: 'wr-q-done' };
+const store = { get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }, set(k, v){ try { localStorage.setItem(k, v); } catch(e){} } };
+
+function rid(){
+  let r = store.get(LS.rid);
+  if (!r){ r = (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2)); store.set(LS.rid, r); }
+  return r;
+}
+function isShown(el){ return !el.closest('.cond:not(.open)'); }
+
+function evalConds(){
+  $$('.cond', form).forEach(c => {
+    const [name, vals] = c.dataset.when.split('=');
+    const set = vals.split('|');
+    const on = $$(`[name="${name}"]`, form).some(i => i.checked && set.includes(i.value) && isShownInput(i));
+    c.classList.toggle('open', on);
+    if ('inert' in c) c.inert = !on;
+  });
+}
+function isShownInput(i){ const c = i.closest('.cond'); return !c || c.classList.contains('open'); }
+function syncOn(){
+  $$('.opt', form).forEach(l => { const i = l.querySelector('input'); l.classList.toggle('on', !!(i && i.checked)); });
+  const sc = $('#caseScale'); const sel = $('input[name="cases"]:checked', sc);
+  const v = sel ? +sel.value : -1;
+  sc.style.setProperty('--v', v < 0 ? 0 : v / 8);
+  $$('.opt', sc).forEach(l => l.classList.toggle('past', +l.querySelector('input').value < v));
+}
+
+function validate(n){
+  const sec = $(`.step[data-step="${n}"]`, form);
+  let first = null;
+  $$('[data-req]', sec).forEach(q => {
+    if (!isShown(q)){ q.classList.remove('invalid'); return; }
+    let ok = true;
+    if (q.dataset.req === 'text'){ const i = $('input,textarea', q); ok = i.value.trim().length > 0; }
+    else {
+      ok = $$(`[name="${q.dataset.name}"]`, form).some(i => i.checked);
+      if (!ok && q.dataset.alt){ const a = form.elements[q.dataset.alt]; ok = !!(a && a.value.trim()); }
+      if (ok){ // "Other" ticked needs its text
+        const other = $(`[name="${q.dataset.name}"][value="other"]`, form);
+        const otherTxt = form.elements[q.dataset.name + 'Other'];
+        if (other && other.checked && otherTxt && !otherTxt.value.trim() && !$$(`[name="${q.dataset.name}"]`, form).some(i => i.checked && i.value !== 'other')) ok = false;
+      }
+    }
+    q.classList.toggle('invalid', !ok);
+    if (!ok && !first) first = q;
+  });
+  if (first){
+    first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    const f = $('input:not([type=radio]):not([type=checkbox]),textarea', first);
+    if (f && first.dataset.req === 'text') setTimeout(() => f.focus({ preventScroll: true }), 350);
+    return false;
+  }
+  return true;
+}
+form.addEventListener('change', e => {
+  evalConds(); syncOn();
+  const q = e.target.closest('.invalid'); if (q) q.classList.remove('invalid');
+  saveDraft();
+});
+form.addEventListener('input', e => { const q = e.target.closest('.invalid'); if (q && e.target.value.trim()) q.classList.remove('invalid'); saveDraft(); });
+
+function showStep(n, scroll){
+  step = n;
+  $$('.step', form).forEach(s => { s.hidden = +s.dataset.step !== n; });
+  $('#backBtn').hidden = n === 1;
+  const nb = $('#nextBtn');
+  nb.innerHTML = n === STEPS ? 'ส่งแบบสอบถาม <span class="en">Submit</span><span class="arr"></span>' : 'ถัดไป <span class="en">Next</span><span class="arr"></span>';
+  $('#fstepNo').textContent = '0' + n;
+  $('#fstepName').textContent = STEP_NAMES[n - 1];
+  $('#fhead').style.setProperty('--fp', n / STEPS);
+  $$('#stepper li').forEach(li => { const s = +li.dataset.s; li.classList.toggle('on', s === n); li.classList.toggle('done', s < n); });
+  $('#stepper').style.setProperty('--sp', (n - 1) / (STEPS - 1));
+  if (scroll) goTo('fcard');
+}
+$('#nextBtn').addEventListener('click', () => {
+  $('#sendErr').classList.remove('on');
+  if (!validate(step)) return;
+  if (step < STEPS) showStep(step + 1, true); else submit();
+});
+$('#backBtn').addEventListener('click', () => showStep(step - 1, true));
+
+/* draft save / restore */
+function rawState(){
+  const o = {};
+  $$('input,textarea', form).forEach(i => {
+    if (!i.name || i.name === 'website') return;
+    if (i.type === 'radio'){ if (i.checked) o[i.name] = i.value; }
+    else if (i.type === 'checkbox'){ (o[i.name] = o[i.name] || []); if (i.checked) o[i.name].push(i.value); }
+    else o[i.name] = i.value;
+  });
+  return o;
+}
+let saveT;
+function saveDraft(){ clearTimeout(saveT); saveT = setTimeout(() => store.set(LS.draft, JSON.stringify(rawState())), 250); }
+function restore(){
+  let d; try { d = JSON.parse(store.get(LS.draft) || 'null'); } catch(e){}
+  if (!d) return false;
+  $$('input,textarea', form).forEach(i => {
+    if (!(i.name in d)) return;
+    const v = d[i.name];
+    if (i.type === 'radio') i.checked = v === i.value;
+    else if (i.type === 'checkbox') i.checked = Array.isArray(v) && v.includes(i.value);
+    else i.value = v || '';
+  });
+  return true;
+}
+
+/* collect readable answers */
+function pick(name){
+  const els = $$(`[name="${name}"]`, form).filter(isShownInput);
+  if (!els.length) return '';
+  if (els[0].type === 'radio'){ const c = els.find(e => e.checked); return c ? c.dataset.l : ''; }
+  if (els[0].type === 'checkbox'){
+    const other = form.elements[name + 'Other'];
+    return els.filter(e => e.checked).map(e => e.value === 'other' && other && other.value.trim() ? 'อื่นๆ: ' + other.value.trim() : e.dataset.l).join(', ');
+  }
+  return els[0].value.trim();
+}
+function collect(){
+  const veneerYes = (form.elements.veneer.value || '') === 'yes';
+  return {
+    rid: rid(),
+    firstName: pick('firstName'), lastName: pick('lastName'),
+    drinks: pick('drinks'), coffee: pick('coffee'), tea: pick('tea'), sweet: pick('sweet'), alt: pick('alt'),
+    dairy: pick('dairy'), plant: pick('plant'),
+    allergy: pick('allergy'), allergen: pick('allergen'), allergyDetail: pick('allergyDetail'),
+    diet: pick('diet'), dietItem: pick('dietItem'), dietDetail: pick('dietDetail'),
+    veneer: pick('veneer'), years: veneerYes ? pick('years') : '', cases: veneerYes ? pick('cases') : '',
+    lab: veneerYes ? pick('lab') : '', material: veneerYes ? pick('material') : '', cement: veneerYes ? pick('cement') : '',
+    coursesYN: pick('coursesYN'), courses: pick('courses'),
+    digital: pick('digital'), scanner: pick('scanner'), scannerBrand: pick('scannerBrand'),
+    note: pick('note'),
+    website: form.elements.website.value,
+    device: navigator.userAgent.slice(0, 180)
+  };
+}
+
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function submit(){
+  const data = collect();
+  const btn = $('#nextBtn');
+  btn.disabled = true; $('#sending').classList.add('on');
+  try {
+    let res;
+    if (!API){ await sleep(1400); res = { ok: true, preview: true }; console.info('[preview] would send', data); }
+    else {
+      const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 30000);
+      const r = await fetch(API, { method: 'POST', body: JSON.stringify(data), signal: ctl.signal });
+      clearTimeout(to);
+      res = await r.json();
+    }
+    if (!res || !res.ok) throw new Error((res && res.error) || 'failed');
+    store.set(LS.done, JSON.stringify({ at: Date.now(), name: data.firstName }));
+    showThanks(data);
+  } catch(err){
+    console.error(err);
+    $('#sendErr').classList.add('on');
+  } finally {
+    btn.disabled = false; $('#sending').classList.remove('on');
+  }
+}
+
+function thaiPart(s){ return s.split(', ').map(x => x.split(' · ')[0]).join(' · '); }
+function showThanks(d){
+  form.hidden = true;
+  const t = $('#thanks'); t.hidden = false;
+  $('#thanksHi').textContent = 'ขอบคุณ คุณหมอ' + d.firstName;
+  const rows = [];
+  const drink = [d.coffee, d.tea, d.alt].filter(Boolean).map(thaiPart).join(' · ');
+  if (drink) rows.push(['Break drinks|เครื่องดื่ม', drink + (d.sweet ? ' — ' + thaiPart(d.sweet) : '')]);
+  if (d.dairy) rows.push(['Milk|นม', thaiPart(d.dairy) + (d.plant ? ' (' + thaiPart(d.plant) + ')' : '')]);
+  rows.push(['Allergies|แพ้อาหาร', d.allergen || d.allergyDetail ? [d.allergen && thaiPart(d.allergen), d.allergyDetail].filter(Boolean).join(' · ') : 'ไม่มี']);
+  rows.push(['Diet|ข้อจำกัดอาหาร', d.dietItem || d.dietDetail ? [d.dietItem && thaiPart(d.dietItem), d.dietDetail].filter(Boolean).join(' · ') : 'ไม่มี']);
+  if (d.cases) rows.push(['Veneer cases|เคสวีเนียร์', thaiPart(d.cases)]);
+  $('#recap').innerHTML = rows.map(([k, v]) => `<div><dt>${esc(k.split('|')[0])}<i>${esc(k.split('|')[1])}</i></dt><dd>${esc(v)}</dd></div>`).join('');
+  goTo('fcard');
+}
+$('#editBtn').addEventListener('click', () => {
+  $('#thanks').hidden = true; form.hidden = false; showStep(1, true);
+  setNotice();
+});
+
+/* calendar links */
+(function(){
+  const g = d => 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(`WHITE / RED · Day ${d.n} — ${d.lead} ${d.word.charAt(0) + d.word.slice(1).toLowerCase()}`) + '&dates=' + d.cal[0] + '/' + d.cal[1] + '&location=' + encodeURIComponent(d.venue + ', Bangkok') + '&details=' + encodeURIComponent('WHITE / RED — Biomimetic Smile Design. A 3-day veneer course with Dr. Hattapol Kumchai.');
+  const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//hatt//WHITE RED//EN','CALSCALE:GREGORIAN']
+    .concat(...DAYS.map(d => ['BEGIN:VEVENT', 'UID:white-red-day' + d.n + '@hatt', 'DTSTAMP:20261212T000000Z', 'DTSTART:' + d.cal[0], 'DTEND:' + d.cal[1], 'SUMMARY:WHITE / RED · Day ' + d.n + ' — ' + d.lead + ' ' + d.word, 'LOCATION:' + d.venue + '\\, Bangkok', 'DESCRIPTION:A 3-day veneer course with Dr. Hattapol Kumchai.', 'END:VEVENT']))
+    .concat('END:VCALENDAR').join('\r\n');
+  $('#calLinks').innerHTML = DAYS.map(d => `<a href="${g(d)}" target="_blank" rel="noopener">${icon('cal')}Day ${d.n} · Google</a>`).join('') +
+    `<a href="data:text/calendar;charset=utf-8,${encodeURIComponent(ics)}" download="WHITE-RED-2027.ics">${icon('cal')}Apple / Outlook (.ics)</a>`;
+})();
+
+function toast(msg){ $('#toastText').textContent = msg; $('#toast').classList.add('on'); setTimeout(() => $('#toast').classList.remove('on'), 4200); }
+function setNotice(){
+  let done; try { done = JSON.parse(store.get(LS.done) || 'null'); } catch(e){}
+  if (done){
+    const dt = new Date(done.at).toLocaleDateString('th-TH', { day: 'numeric', month: 'long', year: 'numeric' });
+    $('#noticeText').textContent = `ทีมงานได้รับคำตอบของคุณหมอแล้วเมื่อ ${dt} — แก้ไขและส่งใหม่ได้ทุกเมื่อ ระบบจะอัปเดตคำตอบเดิม`;
+    $('#notice').classList.add('on');
+  }
+}
+
+/* init */
+const restored = restore();
+evalConds(); syncOn(); showStep(1, false); setNotice();
+if (restored && !store.get(LS.done)) setTimeout(() => toast('กู้คืนคำตอบที่คุณหมอกรอกค้างไว้แล้ว · Draft restored'), 1600);
+</script>
+</body>
+</html>
