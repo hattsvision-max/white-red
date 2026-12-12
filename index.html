@@ -422,6 +422,10 @@ section{position:relative}
 .fields2{display:grid;gap:22px}
 @media(min-width:620px){.fields2{grid-template-columns:1fr 1fr;gap:28px}}
 .fields2 .field,.fields2 .field+.field{margin-top:0}
+.nm-k{display:flex;align-items:center;gap:12px;margin:0 0 10px;font-family:var(--thai);font-size:13.5px;color:var(--white)}
+.nm-k::before{content:"";width:5px;height:5px;background:var(--red);flex:none}
+.nm-k span{font-family:var(--sans);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--dim)}
+.nm-k.en-k{margin-top:40px}
 .field input,.field textarea{display:block;width:100%;background:transparent;border:0;border-bottom:1px solid var(--hair);border-radius:0;padding:28px 0 12px;font-family:var(--thai);font-size:17px;font-weight:400;color:var(--white);outline:none;-webkit-appearance:none;appearance:none;transition:border-color .3s}
 .field textarea{min-height:110px;resize:vertical;line-height:1.7;border:1px solid var(--hair);padding:30px 16px 14px;margin-top:4px}
 .field label{position:absolute;left:0;top:28px;pointer-events:none;font-family:var(--thai);font-size:16px;color:var(--dim);transition:all .35s var(--ease);transform-origin:left top}
@@ -658,9 +662,10 @@ section{position:relative}
           <section class="step" data-step="1" data-name="ผู้ตอบแบบสอบถาม">
             <div class="step-intro">
               <h3>ผู้ตอบแบบสอบถาม<small>About you</small></h3>
-              <p>กรอกชื่อและนามสกุลของคุณหมอ เพื่อให้ทีมงานทราบว่าเป็นคำตอบของท่านใด<span class="en">Please tell us your name so we know whose answers these are.</span></p>
+              <p>กรอกชื่อและนามสกุลของคุณหมอ ทั้งภาษาไทยและภาษาอังกฤษ เพื่อให้ทีมงานทราบว่าเป็นคำตอบของท่านใด<span class="en">Please give your name in Thai and in English so we know whose answers these are.</span></p>
             </div>
             <div class="q" style="border-top:0">
+              <p class="nm-k">ภาษาไทย<span>In Thai</span></p>
               <div class="fields2">
                 <div class="field" data-req="text">
                   <input id="f-first" name="firstName" type="text" placeholder=" " autocomplete="given-name" maxlength="80">
@@ -673,7 +678,20 @@ section{position:relative}
                   <p class="err">กรุณากรอกนามสกุล · Please enter your last name</p>
                 </div>
               </div>
-              <span class="field"><span class="hint">พิมพ์เป็นภาษาไทยหรือภาษาอังกฤษก็ได้ · Thai or English</span></span>
+              <p class="nm-k en-k">ภาษาอังกฤษ<span>In English</span></p>
+              <div class="fields2">
+                <div class="field" data-req="en">
+                  <input id="f-first-en" name="firstNameEn" type="text" placeholder=" " lang="en" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="80">
+                  <label for="f-first-en">ชื่อ<small>First name</small></label><i class="ul"></i>
+                  <p class="err">กรุณากรอกชื่อเป็นตัวอักษรภาษาอังกฤษ · Please use English letters</p>
+                </div>
+                <div class="field" data-req="en">
+                  <input id="f-last-en" name="lastNameEn" type="text" placeholder=" " lang="en" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="80">
+                  <label for="f-last-en">นามสกุล<small>Last name</small></label><i class="ul"></i>
+                  <p class="err">กรุณากรอกนามสกุลเป็นตัวอักษรภาษาอังกฤษ · Please use English letters</p>
+                </div>
+              </div>
+              <span class="field"><span class="hint">ชื่อภาษาอังกฤษ พิมพ์ตามตัวสะกดที่คุณหมอใช้อย่างเป็นทางการ · English name as you spell it officially</span></span>
             </div>
           </section>
 
@@ -1238,6 +1256,13 @@ function syncOn(){
   $$('.opt', sc).forEach(l => l.classList.toggle('past', +l.querySelector('input').value < v));
 }
 
+const LATIN = /^[A-Za-zÀ-ÖØ-öø-ÿ][A-Za-zÀ-ÖØ-öø-ÿ .'\-]*$/;
+const enOK = v => LATIN.test(v.trim());
+function normEn(v){
+  v = v.replace(/\s+/g, ' ').trim();
+  if (v && (v === v.toLowerCase() || v === v.toUpperCase())) v = v.toLowerCase().replace(/(^|[\s\-'])([a-zà-öø-ÿ])/g, (m, a, b) => a + b.toUpperCase());
+  return v;
+}
 function validate(n){
   const sec = $(`.step[data-step="${n}"]`, form);
   let first = null;
@@ -1245,6 +1270,7 @@ function validate(n){
     if (!isShown(q)){ q.classList.remove('invalid'); return; }
     let ok = true;
     if (q.dataset.req === 'text'){ const i = $('input,textarea', q); ok = i.value.trim().length > 0; }
+    else if (q.dataset.req === 'en'){ ok = enOK($('input', q).value); }
     else {
       ok = $$(`[name="${q.dataset.name}"]`, form).some(i => i.checked);
       if (!ok && q.dataset.alt){ const a = form.elements[q.dataset.alt]; ok = !!(a && a.value.trim()); }
@@ -1260,7 +1286,7 @@ function validate(n){
   if (first){
     first.scrollIntoView({ behavior: 'smooth', block: 'center' });
     const f = $('input:not([type=radio]):not([type=checkbox]),textarea', first);
-    if (f && first.dataset.req === 'text') setTimeout(() => f.focus({ preventScroll: true }), 350);
+    if (f && (first.dataset.req === 'text' || first.dataset.req === 'en')) setTimeout(() => f.focus({ preventScroll: true }), 350);
     return false;
   }
   return true;
@@ -1270,7 +1296,14 @@ form.addEventListener('change', e => {
   const q = e.target.closest('.invalid'); if (q) q.classList.remove('invalid');
   saveDraft();
 });
-form.addEventListener('input', e => { const q = e.target.closest('.invalid'); if (q && e.target.value.trim()) q.classList.remove('invalid'); saveDraft(); });
+form.addEventListener('input', e => { const q = e.target.closest('.invalid'); if (q && e.target.value.trim() && (q.dataset.req !== 'en' || enOK(e.target.value))) q.classList.remove('invalid'); saveDraft(); });
+/* English name: tidy spaces, Title Case when typed all lower/upper, flag non-English letters on leaving the field */
+form.addEventListener('focusout', e => {
+  const q = e.target.closest('[data-req="en"]'); if (!q) return;
+  const i = e.target; const v = normEn(i.value);
+  if (v !== i.value){ i.value = v; saveDraft(); }
+  if (v && !enOK(v)) q.classList.add('invalid');
+});
 
 function showStep(n, scroll){
   step = n;
@@ -1334,6 +1367,7 @@ function collect(){
   return {
     rid: rid(),
     firstName: pick('firstName'), lastName: pick('lastName'),
+    firstNameEn: normEn(pick('firstNameEn')), lastNameEn: normEn(pick('lastNameEn')),
     drinks: pick('drinks'), coffee: pick('coffee'), tea: pick('tea'), sweet: pick('sweet'), alt: pick('alt'),
     dairy: pick('dairy'), plant: pick('plant'),
     allergy: pick('allergy'), allergen: pick('allergen'), allergyDetail: pick('allergyDetail'),
@@ -1379,6 +1413,7 @@ function showThanks(d){
   const t = $('#thanks'); t.hidden = false;
   $('#thanksHi').textContent = 'ขอบคุณ คุณหมอ' + d.firstName;
   const rows = [];
+  rows.push(['Name|ชื่อ', [d.firstName + ' ' + d.lastName, (d.firstNameEn + ' ' + d.lastNameEn).trim()].filter(Boolean).join(' · ')]);
   const drink = [d.coffee, d.tea, d.alt].filter(Boolean).map(thaiPart).join(' · ');
   if (drink) rows.push(['Break drinks|เครื่องดื่ม', drink + (d.sweet ? ' — ' + thaiPart(d.sweet) : '')]);
   if (d.dairy) rows.push(['Milk|นม', thaiPart(d.dairy) + (d.plant ? ' (' + thaiPart(d.plant) + ')' : '')]);
